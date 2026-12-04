@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Интерактивный 3D-просмотр четырёх машин Clutter Cup">
+  <meta name="theme-color" content="#171b1b">
+  <title>Clutter Cup — 3D-гараж</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+  <header class="page-header">
+    <span class="brand">CLUTTER CUP</span>
+    <span class="header-label">3D-гараж</span>
+  </header>
+  <main class="layout">
+    <aside class="sidebar" aria-label="Выбор машины">
+      <h1>Машины</h1>
+      <div id="models" class="model-list" role="group" aria-label="Четыре сборки"></div>
+    </aside>
+    <section class="viewer" aria-labelledby="model-title">
+      <div class="viewport" id="viewport" aria-label="Интерактивная трёхмерная модель"></div>
+      <div class="model-heading">
+        <h2 id="model-title">Корзина с миксером</h2>
+        <p id="model-detail">Деревянный куб и колёса-тарелки</p>
+      </div>
+      <div class="tools" role="group" aria-label="Управление камерой">
+        <button id="zoom-out" type="button" aria-label="Отдалить" title="Отдалить">−</button>
+        <button id="zoom-in" type="button" aria-label="Приблизить" title="Приблизить">+</button>
+        <button id="reset" type="button">Сбросить ракурс</button>
+      </div>
+      <p id="status" class="status" role="status">Загружаем машину…</p>
+      <div class="help" id="help">Перетащите для вращения. Колёсико или щипок меняют масштаб.</div>
+    </section>
+  </main>
+  <script type="module" src="./viewer.js"></script>
+</body>
+</html>
