@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#21170f">
+  <link rel="icon" href="data:,">
+  <title>Clutter Cup · Главное меню</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f4ead9;
+      --paper: #231910;
+      --muted: #d2bda5;
+      --accent: #f4bb7a;
+      --outline: #6f5035;
+      font-family: system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      color: var(--ink);
+      background: radial-gradient(ellipse at top left, #523520 0, transparent 54%), var(--paper);
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+    .chooser {
+      max-width: 1320px;
+      margin: auto;
+      padding: max(34px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right))
+        max(34px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left));
+    }
+    .brand { color: var(--accent); font-weight: 750; font-size: .93rem; margin: 0 0 10px; }
+    h1 {
+      max-width: 16ch;
+      margin: 0;
+      font: 700 clamp(2.4rem, 5.3vw, 5.1rem)/.98 Georgia, serif;
+      letter-spacing: -.042em;
+      text-wrap: balance;
+    }
+    .intro { color: var(--muted); line-height: 1.5; margin: 15px 0 clamp(20px, 4vw, 38px); }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.7vw, 23px); }
+    .card {
+      display: block;
+      overflow: hidden;
+      border: 1px solid var(--outline);
+      border-radius: 15px;
+      background: #32241a;
+      text-decoration: none;
+    }
+    .card:hover { border-color: var(--accent); background: #442e1d; }
+    .preview {
+      isolation: isolate;
+      position: relative;
+      display: block;
+      aspect-ratio: 16 / 9;
+      background: var(--base);
+      border-bottom: 1px solid var(--outline);
+    }
+    .preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .card[data-key="a"] { --base: #61442b; }
+    .card[data-key="b"] { --base: #783e2f; }
+    .card[data-key="c"] { --base: #36564b; }
+    .card-name {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 65px;
+      gap: 8px;
+      padding: 10px 16px;
+      font-size: clamp(1.02rem, 2vw, 1.45rem);
+      font-weight: 700;
+    }
+    .card-name span { color: var(--accent); font-size: 1.3em; }
+    .viewer { position: fixed; inset: 0; background: var(--paper); }
+    .viewer iframe { display: block; border: 0; width: 100%; height: 100%; }
+    .back {
+      position: fixed;
+      z-index: 1;
+      top: max(7px, env(safe-area-inset-top));
+      left: max(7px, env(safe-area-inset-left));
+      display: grid;
+      place-items: center;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 4px 11px;
+      border-radius: 12px;
+      border: 1px solid #e8bf8b;
+      color: #fff4dc;
+      background: #241a12f5;
+      text-decoration: none;
+      font-size: .86rem;
+      font-weight: 700;
+    }
+    .viewer[data-key="b"] .back {
+      right: max(7px, env(safe-area-inset-right));
+      left: auto;
+    }
+    @media (orientation: portrait) {
+      .viewer[data-key="b"] .back { top: max(calc(40px + 30vw), env(safe-area-inset-top)); }
+    }
+    @media (max-width: 650px) {
+      .chooser {
+        padding-right: max(15px, env(safe-area-inset-right));
+        padding-left: max(15px, env(safe-area-inset-left));
+      }
+      .cards { grid-template-columns: 1fr; }
+      .card { display: grid; grid-template-columns: 46% 1fr; }
+      .preview { border-bottom: 0; border-right: 1px solid var(--outline); }
+      .card-name { padding: 8px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="chooser" id="chooser">
+    <p class="brand">Clutter Cup</p>
+    <h1>Выбери главное меню</h1>
+    <p class="intro">Открой любой вариант и попробуй его кнопки.</p>
+    <nav class="cards" aria-label="Варианты главного меню">
+      <a class="card" data-key="a" href="#a">
+        <span class="preview"><img src="previews/a.jpg" alt="" width="640" height="360"></span>
+        <strong class="card-name">Верстак <span aria-hidden="true">↗</span></strong>
+      </a>
+      <a class="card" data-key="b" href="#b">
+        <span class="preview"><img src="previews/b.jpg" alt="" width="640" height="360"></span>
+        <strong class="card-name">Афиша кубка <span aria-hidden="true">↗</span></strong>
+      </a>
+      <a class="card" data-key="c" href="#c">
+        <span class="preview"><img src="previews/c.jpg" alt="" width="640" height="360"></span>
+        <strong class="card-name">Шкафчик пилота <span aria-hidden="true">↗</span></strong>
+      </a>
+    </nav>
+  </main>
+  <section class="viewer" id="viewer" aria-label="Демонстрация меню" hidden>
+    <a class="back" id="back" href="#" aria-label="Вернуться к выбору вариантов">‹ К выбору</a>
+  </section>
+  <script id="offline-variants" type="application/json">null</script>
+  <script>
+    const offline = JSON.parse(document.getElementById('offline-variants').textContent);
+    const chooser = document.getElementById('chooser');
+    const viewer = document.getElementById('viewer');
+    const back = document.getElementById('back');
+    const cards = new Map([...document.querySelectorAll('.card')].map(card => [card.dataset.key, card]));
+    let frame;
+    let offlineUrl;
+    let active = '';
+
+    for (const image of document.querySelectorAll('.preview img')) {
+      const hideBrokenImage = () => { image.hidden = true; };
+      image.addEventListener('error', hideBrokenImage);
+      if (image.complete && image.naturalWidth === 0) hideBrokenImage();
+    }
+
+    function closeFrame() {
+      if (frame) frame.remove();
+      if (offlineUrl) URL.revokeObjectURL(offlineUrl);
+      frame = undefined;
+      offlineUrl = undefined;
+    }
+
+    function showRoute() {
+      const key = location.hash.slice(1).toLowerCase();
+      const card = cards.get(key);
+      if (!card) {
+        const previous = cards.get(active);
+        active = '';
+        viewer.hidden = true;
+        chooser.hidden = false;
+        closeFrame();
+        document.title = 'Clutter Cup · Главное меню';
+        if (previous) previous.focus();
+        return;
+      }
+      if (active === key) return;
+      active = key;
+      viewer.dataset.key = key;
+      chooser.hidden = true;
+      viewer.hidden = false;
+      const title = card.querySelector('.card-name').firstChild.textContent.trim();
+      document.title = title + ' · Clutter Cup';
+      closeFrame();
+      frame = document.createElement('iframe');
+      frame.id = 'demo-frame';
+      frame.title = title;
+      if (offline) {
+        offlineUrl = URL.createObjectURL(new Blob([offline[key]], { type: 'text/html;charset=utf-8' }));
+        frame.src = offlineUrl;
+      } else frame.setAttribute('src', 'variants/' + key + '.html');
+      viewer.append(frame);
+      back.focus({ preventScroll: true });
+    }
+
+    addEventListener('hashchange', showRoute);
+    addEventListener('keydown', event => {
+      if (event.key === 'Escape' && active) location.hash = '';
+    });
+    showRoute();
+  </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#133b38">
+  <title>Clutter Cup — Шкафчик пилота</title>
+  <link rel="icon" href="media/icon.png">
+  <link rel="stylesheet" href="menu.css">
+  <script defer src="menu.js"></script>
+</head>
+<body class="locker">
+  <main class="home" aria-labelledby="game-title">
+    <div class="locker-door" aria-hidden="true">
+      <div class="locker-slots"></div>
+      <div class="locker-photo"><img src="media/mira.webp" alt="" fetchpriority="high"></div>
+      <div class="locker-handle"></div>
+    </div>
+    <section class="locker-controls">
+      <h1 class="wordmark" id="game-title">Clutter<br><em>Cup</em></h1>
+      <nav aria-label="Главное меню" class="locker-actions">
+        <button class="action secondary" type="button" data-route="garage">Гараж <span aria-hidden="true">→</span></button>
+        <button class="action primary" type="button" data-route="race">Гонка <span aria-hidden="true">→</span></button>
+        <button class="tool" type="button" data-route="settings">Настройки</button>
+        <button class="text-action" type="button" data-route="exit">Выход</button>
+      </nav>
+    </section>
+  </main>
+  <dialog id="menu-panel" aria-labelledby="panel-title"></dialog>
+</body>
+</html>
