@@ -12,6 +12,7 @@
   const clamp = (n, min, max) => Math.min(max, Math.max(min, n));
   const keys = { podium: 'podium', build: 'build', shop: 'shop' };
   let active, drag, blockedClick;
+  let shopTap, lastShopTouch;
   const history = [];
   let build = { ...initialBuild, ...read(keys.build, {}) };
   let shop = read(keys.shop, { wallet: 300, bought: {} });
@@ -236,6 +237,34 @@
     notice(view, 'Демо-покупка: ' + item.name + ' · остаток ' + shop.wallet + ' монет.');
   }
 
+  function beginShopTap(event) {
+    if (!event.isPrimary || event.button !== 0) return;
+    if (event.pointerType !== 'touch') {
+      lastShopTouch = null;
+      return;
+    }
+    const button = event.target.closest('button[data-action="buy"]');
+    const view = button?.closest('[data-screen="shop"]');
+    if (!button || button.disabled || view !== active || drag) return;
+    shopTap = { id: event.pointerId, button, view, x: event.clientX, y: event.clientY, moved: false };
+  }
+
+  function moveShopTap(event) {
+    if (shopTap?.id !== event.pointerId) return;
+    if (Math.hypot(event.clientX - shopTap.x, event.clientY - shopTap.y) >= 8) shopTap.moved = true;
+  }
+
+  function finishShopTap(event, canceled = false) {
+    if (shopTap?.id !== event.pointerId) return;
+    moveShopTap(event);
+    const { button, view, moved } = shopTap;
+    shopTap = null;
+    lastShopTouch = { button, at: event.timeStamp };
+    if (canceled || moved || active !== view || button.disabled) return;
+    const release = document.elementFromPoint(event.clientX, event.clientY);
+    if (button.contains(release)) buy(view);
+  }
+
   function browse(view, delta) {
     const list = view.querySelector('[data-item-list]');
     if (!list) return;
@@ -427,16 +456,25 @@
     }
   }
 
-  document.addEventListener('pointerdown', pointerDown);
-  document.addEventListener('pointermove', pointerMove, { passive: false });
-  document.addEventListener('pointerup', event => finishDrag(event));
-  document.addEventListener('pointercancel', event => finishDrag(event, true));
+  document.addEventListener('pointerdown', event => { beginShopTap(event); pointerDown(event); });
+  document.addEventListener('pointermove', event => { moveShopTap(event); pointerMove(event); }, { passive: false });
+  document.addEventListener('pointerup', event => { finishShopTap(event); finishDrag(event); });
+  document.addEventListener('pointercancel', event => { finishShopTap(event, true); finishDrag(event, true); });
   document.addEventListener('click', event => {
     const control = event.target.closest('[data-action], [data-podium-reset], [data-podium-share], [data-list-step]');
     const view = control?.closest('[data-view]') || (control && podiumControls.contains(control) ? active : null);
     if (!view || active !== view) return;
     const action = control.dataset.action || (control.hasAttribute('data-podium-reset') ? 'podium-reset' :
       control.hasAttribute('data-podium-share') ? 'podium-share' : 'browse');
+    // Chromium can omit the compatibility click after a swipe. Touch purchases
+    // are completed by the pointer pair, so consume any matching click here.
+    const legacyTouchClick = !event.pointerType && lastShopTouch?.button === control &&
+      event.timeStamp - lastShopTouch.at < 400;
+    if (action === 'buy' && view.dataset.screen === 'shop' && event.detail &&
+        (event.pointerType === 'touch' || legacyTouchClick)) {
+      event.preventDefault();
+      return;
+    }
     if (performance.now() < blockedClick && event.detail &&
         ['equip', 'preview', 'buy'].includes(action)) { event.preventDefault(); return; }
     const target = { garage: 'garage', shop: 'shop', back: control.hash?.slice(1).split('-')[0] || 'home' }[action];
