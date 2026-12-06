@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Clutter Cup · Выбор экранов</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true">
+  <symbol id="race" viewBox="0 0 24 24"><path d="M5 21V4m0 1c4-3 7 3 13 0v10c-6 3-9-3-13 0m5-10v4m4-2v4m4 0h-6m-2-1H5"></path></symbol>
+  <symbol id="garage" viewBox="0 0 24 24"><path d="M5 19h14M7 19v-6m10 6v-6M5 13h14l-2-6H7l-2 6m4 3h.01m6 0h.01"></path></symbol>
+  <symbol id="shop" viewBox="0 0 24 24"><path d="M4 10h16l-2 10H6L4 10Zm4 0 4-6 4 6m-6 3v4m4-4v4"></path></symbol>
+  <symbol id="achievements" viewBox="0 0 24 24"><path d="M8 4h8v6a4 4 0 0 1-8 0V4Zm0 2H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 2v6m-4 0h8"></path></symbol>
+  <symbol id="settings" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14m-10-3v6m5-11v6m-5-11v6"></path></symbol>
+  <symbol id="exit" viewBox="0 0 24 24"><path d="M11 4H5v16h6m-1-8h10m-4-4 4 4-4 4"></path></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"></path></symbol>
+  <symbol id="undo" viewBox="0 0 24 24"><path d="M8 7l-4 4 4 4m-4-4h9a5 5 0 0 1 5 5v2"></path></symbol>
+  <symbol id="move" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9 6l3-3 3 3m-6 12 3 3 3-3M6 9l-3 3 3 3m12-6 3 3-3 3"></path></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M5 4h12l3 3v13H4V4h1Zm3 0v6h8V4m-8 16v-6h8v6"></path></symbol>
+</svg>
+<main class="showcase">
+  <header class="review-header">
+    <h1>Clutter Cup <span>Выбор экранов</span></h1>
+    <nav class="review-switcher" data-gallery-nav aria-label="Экраны и варианты">
+      <div class="route-group" role="group" aria-label="Меню"><span>Меню</span><a data-route href="#home-a" aria-label="Меню, вариант A" aria-current="page">A</a><a data-route href="#home-b" aria-label="Меню, вариант B">B</a></div>
+      <div class="route-group" role="group" aria-label="Гараж"><span>Гараж</span><a data-route href="#garage-a" aria-label="Гараж, вариант A">A</a><a data-route href="#garage-b" aria-label="Гараж, вариант B">B</a></div>
+      <div class="route-group" role="group" aria-label="Магазин"><span>Магазин</span><a data-route href="#shop-a" aria-label="Магазин, вариант A">A</a><a data-route href="#shop-b" aria-label="Магазин, вариант B">B</a></div>
+    </nav>
+  </header>
+  <div class="game-frame">
+<section class="game-view home home-a" id="home-a" data-view="home-a" data-screen="home" data-variant="a" aria-label="Главное меню · A">
+<img class="game-logo" src="assets/title.png" alt="Clutter Cup" draggable="false">
+<div class="stage" data-stage>
+  <div class="podium" data-podium>
+    <div class="model-host" data-model-host aria-label="Повернуть машину">
+      <img class="assembly" src="assets/assembly.png" data-model-fallback alt="Игровая корзина с Мирой на подиуме" draggable="false">
+    </div>
+    <button type="button" class="move-podium" data-move-handle aria-label="Передвинуть подиум" title="Передвинуть подиум"><svg class="icon" aria-hidden="true"><use href="#move"></use></svg></button>
+    
+  </div>
+</div>
+<output data-podium-coordinates hidden>0.0000,0.0000</output>
+<nav class="home-actions" aria-label="Главное меню">
+  <button type="button" class="control action-race" data-action="race"><svg class="icon" aria-hidden="true"><use href="#race"></use></svg><span>Гонка</span><svg class="icon" aria-hidden="true"><use href="#right"></use></svg></button>
+  <a class="control action-garage" data-action="garage" href="#garage-a"><svg class="icon" aria-hidden="true"><use href="#garage"></use></svg><span>Гараж</span></a>
+  <a class="control action-shop" data-action="shop" href="#shop-a"><svg class="icon" aria-hidden="true"><use href="#shop"></use></svg><span>Магазин</span></a>
+  <button type="button" class="control action-achievements" data-action="achievements"><svg class="icon" aria-hidden="true"><use href="#achievements"></use></svg><span>Достижения</span></button>
+  <button type="button" class="control action-settings" data-action="settings"><svg class="icon" aria-hidden="true"><use href="#settings"></use></svg><span>Настройки</span></button>
+  <button type="button" class="control action-exit" data-action="exit"><svg class="icon" aria-hidden="true"><use href="#exit"></use></svg><span>Выход</span></button>
+</nav>
+<div class="feedback" data-feedback aria-live="polite"></div>
+</section>
+<section class="game-view home home-b" id="home-b" data-view="home-b" data-screen="home" data-variant="b" aria-label="Главное меню · B">
+<img class="game-logo" src="assets/title.png" alt="Clutter Cup" draggable="false">
+<div class="stage" data-stage>
+  <div class="podium" data-podium>
+    <div class="model-host" data-model-host aria-label="Повернуть машину">
+      <img class="assembly" src="assets/assembly.png" data-model-fallback alt="Игровая корзина с Мирой на подиуме" draggable="false">
+    </div>
+    <button type="button" class="move-podium" data-move-handle aria-label="Передвинуть подиум" title="Передвинуть подиум"><svg class="icon" aria-hidden="true"><use href="#move"></use></svg></button>
+    
+  </div>
+</div>
+<output data-podium-coordinates hidden>0.0000,0.0000</output>
+<nav class="home-actions" aria-label="Главное меню">
+  <button type="button" class="control action-race" data-action="race"><svg class="icon" aria-hidden="true"><use href="#race"></use></svg><span>Гонка</span><svg class="icon" aria-hidden="true"><use href="#right"></use></svg></button>
+  <a class="control action-garage" data-action="garage" href="#garage-b"><svg class="icon" aria-hidden="true"><use href="#garage"></use></svg><span>Гараж</span></a>
+  <a class="control action-shop" data-action="shop" href="#shop-b"><svg class="icon" aria-hidden="true"><use href="#shop"></use></svg><span>Магазин</span></a>
+  <button type="button" class="control action-achievements" data-action="achievements"><svg class="icon" aria-hidden="true"><use href="#achievements"></use></svg><span>Достижения</span></button>
+  <button type="button" class="control action-settings" data-action="settings"><svg class="icon" aria-hidden="true"><use href="#settings"></use></svg><span>Настройки</span></button>
+  <button type="button" class="control action-exit" data-action="exit"><svg class="icon" aria-hidden="true"><use href="#exit"></use></svg><span>Выход</span></button>
+</nav>
+<div class="feedback" data-feedback aria-live="polite"></div>
+</section>
+<section class="game-view garage garage-a" id="garage-a" data-view="garage-a" data-screen="garage" data-variant="a" aria-label="Гараж · A">
+<header class="view-header">
+  <a class="control action-back" data-action="back" href="#home-a"><svg class="icon" aria-hidden="true"><use href="#back"></use></svg><span>Назад</span></a><h2>Гараж</h2>
+  <div class="garage-tools"><button type="button" class="control undo" data-action="undo" aria-label="Отменить последнее изменение" title="Отменить последнее изменение"><svg class="icon" aria-hidden="true"><use href="#undo"></use></svg></button><button type="button" class="control action-save" data-action="save"><svg class="icon" aria-hidden="true"><use href="#save"></use></svg><span>Сохранить машину</span></button></div>
+</header>
+<div class="stage" data-stage>
+  <div class="podium" data-podium>
+    <div class="model-host" data-model-host aria-label="Повернуть машину">
+      <img class="assembly" src="assets/assembly.png" data-model-fallback alt="Игровая корзина с Мирой на подиуме" draggable="false">
+    </div>
+    
+    <div class="mounts" data-drop-layer aria-label="Крепления">
+      <button type="button" class="mount" data-mount="front-left" style="--mount-x:66%;--mount-y:55%" aria-label="Переднее левое колесо" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="front-right" style="--mount-x:72%;--mount-y:51%" aria-label="Переднее правое колесо" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="rear-left" style="--mount-x:43%;--mount-y:55%" aria-label="Заднее левое колесо" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="rear-right" style="--mount-x:54%;--mount-y:41%" aria-label="Заднее правое колесо" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="drive" style="--mount-x:53%;--mount-y:40%" aria-label="Мотор" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="seat" style="--mount-x:63%;--mount-y:40%" aria-label="Сиденье" tabindex="-1"></button>
+    </div>
+  </div>
+</div>
+<div class="inventory">
+<nav class="categories" aria-label="Категории">
+  <button type="button" data-action="category" data-category="all" aria-pressed="true">Все</button>
+  <button type="button" data-action="category" data-category="dishes" aria-pressed="false">Посуда</button>
+  <button type="button" data-action="category" data-category="home" aria-pressed="false">Дом</button>
+  <button type="button" data-action="category" data-category="drives" aria-pressed="false">Приводы</button>
+</nav>
+<div class="parts-row" data-item-list aria-label="Доступные детали">
+  <button type="button" class="part-card" data-action="equip" data-part-id="plate" data-item-id="plate" data-category="dishes" data-thumb="assets/items/item.plate.png" aria-pressed="true"><img src="assets/items/item.plate.png" alt="" draggable="false"><span data-name>Тарелка</span><small>×4</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="toaster" data-item-id="toaster" data-category="home" data-thumb="assets/items/item.toaster.png" aria-pressed="false"><img src="assets/items/item.toaster.png" alt="" draggable="false"><span data-name>Тостер</span><small>1 в запасе</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="pan" data-item-id="pan" data-category="dishes" data-thumb="assets/items/item.pan.png" aria-pressed="false"><img src="assets/items/item.pan.png" alt="" draggable="false"><span data-name>Сковорода</span><small>1 в запасе</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="mixer" data-item-id="mixer" data-category="drives" data-thumb="assets/items/item.mixer.png" aria-pressed="true"><img src="assets/items/item.mixer.png" alt="" draggable="false"><span data-name>Миксер</span><small>1 уст.</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="pillow" data-item-id="pillow" data-category="home" data-thumb="assets/items/item.pillow.png" aria-pressed="false"><img src="assets/items/item.pillow.png" alt="" draggable="false"><span data-name>Подушка</span><small>1 в запасе</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="wood-cube" data-item-id="wood-cube" data-category="home" data-thumb="assets/items/item.wood-cube.png" aria-pressed="false"><img src="assets/items/item.wood-cube.png" alt="" draggable="false"><span data-name>Кубик</span><small></small></button>
+</div>
+</div>
+<button class="control garage-start" type="button" data-action="start">На старт <svg class="icon" aria-hidden="true"><use href="#right"></use></svg></button>
+<div class="drag-ghost" data-drag-ghost hidden><img alt=""></div>
+<div class="feedback" data-feedback aria-live="polite"></div>
+</section>
+<section class="game-view garage garage-b" id="garage-b" data-view="garage-b" data-screen="garage" data-variant="b" aria-label="Гараж · B">
+<header class="view-header">
+  <a class="control action-back" data-action="back" href="#home-b"><svg class="icon" aria-hidden="true"><use href="#back"></use></svg><span>Назад</span></a><h2>Гараж</h2>
+  <div class="garage-tools"><button type="button" class="control undo" data-action="undo" aria-label="Отменить последнее изменение" title="Отменить последнее изменение"><svg class="icon" aria-hidden="true"><use href="#undo"></use></svg></button><button type="button" class="control action-save" data-action="save"><svg class="icon" aria-hidden="true"><use href="#save"></use></svg><span>Сохранить машину</span></button></div>
+</header>
+<div class="stage" data-stage>
+  <div class="podium" data-podium>
+    <div class="model-host" data-model-host aria-label="Повернуть машину">
+      <img class="assembly" src="assets/assembly.png" data-model-fallback alt="Игровая корзина с Мирой на подиуме" draggable="false">
+    </div>
+    
+    <div class="mounts" data-drop-layer aria-label="Крепления">
+      <button type="button" class="mount" data-mount="front-left" style="--mount-x:66%;--mount-y:55%" aria-label="Переднее левое колесо" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="front-right" style="--mount-x:72%;--mount-y:51%" aria-label="Переднее правое колесо" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="rear-left" style="--mount-x:43%;--mount-y:55%" aria-label="Заднее левое колесо" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="rear-right" style="--mount-x:54%;--mount-y:41%" aria-label="Заднее правое колесо" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="drive" style="--mount-x:53%;--mount-y:40%" aria-label="Мотор" tabindex="-1"></button>
+      <button type="button" class="mount" data-mount="seat" style="--mount-x:63%;--mount-y:40%" aria-label="Сиденье" tabindex="-1"></button>
+    </div>
+  </div>
+</div>
+<div class="inventory">
+<nav class="categories" aria-label="Категории">
+  <button type="button" data-action="category" data-category="all" aria-pressed="true">Все</button>
+  <button type="button" data-action="category" data-category="dishes" aria-pressed="false">Посуда</button>
+  <button type="button" data-action="category" data-category="home" aria-pressed="false">Дом</button>
+  <button type="button" data-action="category" data-category="drives" aria-pressed="false">Приводы</button>
+</nav>
+<div class="parts-row" data-item-list aria-label="Доступные детали">
+  <button type="button" class="part-card" data-action="equip" data-part-id="plate" data-item-id="plate" data-category="dishes" data-thumb="assets/items/item.plate.png" aria-pressed="true"><img src="assets/items/item.plate.png" alt="" draggable="false"><span data-name>Тарелка</span><small>×4</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="mixer" data-item-id="mixer" data-category="drives" data-thumb="assets/items/item.mixer.png" aria-pressed="true"><img src="assets/items/item.mixer.png" alt="" draggable="false"><span data-name>Миксер</span><small>1 уст.</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="pan" data-item-id="pan" data-category="dishes" data-thumb="assets/items/item.pan.png" aria-pressed="false"><img src="assets/items/item.pan.png" alt="" draggable="false"><span data-name>Сковорода</span><small>1 в запасе</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="pillow" data-item-id="pillow" data-category="home" data-thumb="assets/items/item.pillow.png" aria-pressed="false"><img src="assets/items/item.pillow.png" alt="" draggable="false"><span data-name>Подушка</span><small>1 в запасе</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="toaster" data-item-id="toaster" data-category="home" data-thumb="assets/items/item.toaster.png" aria-pressed="false"><img src="assets/items/item.toaster.png" alt="" draggable="false"><span data-name>Тостер</span><small>1 в запасе</small></button>
+  <button type="button" class="part-card" data-action="equip" data-part-id="wood-cube" data-item-id="wood-cube" data-category="home" data-thumb="assets/items/item.wood-cube.png" aria-pressed="false"><img src="assets/items/item.wood-cube.png" alt="" draggable="false"><span data-name>Кубик</span><small></small></button>
+</div>
+</div>
+<button class="control garage-start" type="button" data-action="start">На старт <svg class="icon" aria-hidden="true"><use href="#right"></use></svg></button>
+<div class="drag-ghost" data-drag-ghost hidden><img alt=""></div>
+<div class="feedback" data-feedback aria-live="polite"></div>
+</section>
+<section class="game-view shop shop-a" id="shop-a" data-view="shop-a" data-screen="shop" data-variant="a" aria-label="Магазин · A">
+<header class="view-header"><a class="control action-back" data-action="back" href="#home-a"><svg class="icon" aria-hidden="true"><use href="#back"></use></svg><span>Назад</span></a><h2>Магазин</h2><span class="balance" aria-label="Баланс" data-balance>2 400 монет</span></header>
+<div class="stage" data-stage>
+  <div class="podium" data-podium>
+    <div class="model-host" data-model-host aria-label="Повернуть выбранный предмет">
+      <div class="shop-fallback" data-model-fallback><div class="stand-fallback"></div><img src="assets/items/item.plate.png" alt="Тарелка" draggable="false"></div>
+    </div>
+    
+    
+  </div>
+</div>
+<section class="catalog" aria-label="Каталог">
+<nav class="categories" aria-label="Категории">
+  <button type="button" data-action="category" data-category="all" aria-pressed="true">Все</button>
+  <button type="button" data-action="category" data-category="dishes" aria-pressed="false">Посуда</button>
+  <button type="button" data-action="category" data-category="home" aria-pressed="false">Дом</button>
+  <button type="button" data-action="category" data-category="drives" aria-pressed="false">Приводы</button>
+  <button type="button" data-action="category" data-category="chassis" aria-pressed="false">Корпуса</button>
+</nav>
+<div class="offers" data-item-list aria-label="Товары">
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="plate" data-category="dishes" data-thumb="assets/items/item.plate.png" aria-pressed="true"><img src="assets/items/item.plate.png" alt="" draggable="false"><span data-name>Тарелка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="toaster" data-category="home" data-thumb="assets/items/item.toaster.png" aria-pressed="false"><img src="assets/items/item.toaster.png" alt="" draggable="false"><span data-name>Тостер</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="pan" data-category="dishes" data-thumb="assets/items/item.pan.png" aria-pressed="false"><img src="assets/items/item.pan.png" alt="" draggable="false"><span data-name>Сковорода</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="pillow" data-category="home" data-thumb="assets/items/item.pillow.png" aria-pressed="false"><img src="assets/items/item.pillow.png" alt="" draggable="false"><span data-name>Подушка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="450" data-item-id="mixer" data-category="drives" data-thumb="assets/items/item.mixer.png" aria-pressed="false"><img src="assets/items/item.mixer.png" alt="" draggable="false"><span data-name>Миксер</span><small>450</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="600" data-item-id="kettle" data-category="drives" data-thumb="assets/items/item.kettle.png" aria-pressed="false"><img src="assets/items/item.kettle.png" alt="" draggable="false"><span data-name>Чайник</span><small>600</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="lid" data-category="dishes" data-thumb="assets/items/item.lid.png" aria-pressed="false"><img src="assets/items/item.lid.png" alt="" draggable="false"><span data-name>Крышка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="wood-cube" data-category="home" data-thumb="assets/items/item.wood-cube.png" aria-pressed="false"><img src="assets/items/item.wood-cube.png" alt="" draggable="false"><span data-name>Кубик</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="board" data-category="home" data-thumb="assets/items/item.board.png" aria-pressed="false"><img src="assets/items/item.board.png" alt="" draggable="false"><span data-name>Доска</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="mug" data-category="dishes" data-thumb="assets/items/item.mug.png" aria-pressed="false"><img src="assets/items/item.mug.png" alt="" draggable="false"><span data-name>Кружка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="colander" data-category="dishes" data-thumb="assets/items/item.colander.png" aria-pressed="false"><img src="assets/items/item.colander.png" alt="" draggable="false"><span data-name>Дуршлаг</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="spool" data-category="home" data-thumb="assets/items/item.spool.png" aria-pressed="false"><img src="assets/items/item.spool.png" alt="" draggable="false"><span data-name>Катушка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="yoyo" data-category="home" data-thumb="assets/items/item.yoyo.png" aria-pressed="false"><img src="assets/items/item.yoyo.png" alt="" draggable="false"><span data-name>Йо-йо</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="600" data-item-id="chainsaw" data-category="drives" data-thumb="assets/items/item.chainsaw.png" aria-pressed="false"><img src="assets/items/item.chainsaw.png" alt="" draggable="false"><span data-name>Бензопила</span><small>600</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="600" data-item-id="hamster" data-category="drives" data-thumb="assets/items/item.hamster.png" aria-pressed="false"><img src="assets/items/item.hamster.png" alt="" draggable="false"><span data-name>Хомяк</span><small>600</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="tape" data-category="home" data-thumb="assets/items/item.tape.png" aria-pressed="false"><img src="assets/items/item.tape.png" alt="" draggable="false"><span data-name>Скотч</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-item-id="plastic-basket" data-category="chassis" data-price="450"><img src="assets/items/chassis.plastic-basket.png" alt="" draggable="false"><span data-name>Корзинка</span><small>450</small></button>
+  <button type="button" class="offer" data-action="preview" data-item-id="wood-crate" data-category="chassis" data-price="600"><img src="assets/items/chassis.wood-crate.png" alt="" draggable="false"><span data-name>Ящик</span><small>600</small></button>
+  <button type="button" class="offer" data-action="preview" data-item-id="metal-toolbox" data-category="chassis" data-price="750"><img src="assets/items/chassis.metal-toolbox.png" alt="" draggable="false"><span data-name>Крепыш</span><small>750</small></button>
+</div>
+</section>
+<div class="purchase"><div><h3 data-item-name>Тарелка</h3><p data-item-price>180 монет</p></div><button class="control buy" type="button" data-action="buy"><svg class="icon" aria-hidden="true"><use href="#shop"></use></svg> Купить</button></div>
+<div class="feedback" data-feedback aria-live="polite"></div>
+</section>
+<section class="game-view shop shop-b" id="shop-b" data-view="shop-b" data-screen="shop" data-variant="b" aria-label="Магазин · B">
+<header class="view-header"><a class="control action-back" data-action="back" href="#home-b"><svg class="icon" aria-hidden="true"><use href="#back"></use></svg><span>Назад</span></a><h2>Магазин</h2><span class="balance" aria-label="Баланс" data-balance>2 400 монет</span></header>
+<div class="stage" data-stage>
+  <div class="podium" data-podium>
+    <div class="model-host" data-model-host aria-label="Повернуть выбранный предмет">
+      <div class="shop-fallback" data-model-fallback><div class="stand-fallback"></div><img src="assets/items/item.plate.png" alt="Тарелка" draggable="false"></div>
+    </div>
+    
+    
+  </div>
+</div>
+<section class="catalog" aria-label="Каталог">
+<nav class="categories" aria-label="Категории">
+  <button type="button" data-action="category" data-category="all" aria-pressed="true">Все</button>
+  <button type="button" data-action="category" data-category="dishes" aria-pressed="false">Посуда</button>
+  <button type="button" data-action="category" data-category="home" aria-pressed="false">Дом</button>
+  <button type="button" data-action="category" data-category="drives" aria-pressed="false">Приводы</button>
+  <button type="button" data-action="category" data-category="chassis" aria-pressed="false">Корпуса</button>
+</nav>
+<div class="offers" data-item-list aria-label="Товары">
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="plate" data-category="dishes" data-thumb="assets/items/item.plate.png" aria-pressed="true"><img src="assets/items/item.plate.png" alt="" draggable="false"><span data-name>Тарелка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="toaster" data-category="home" data-thumb="assets/items/item.toaster.png" aria-pressed="false"><img src="assets/items/item.toaster.png" alt="" draggable="false"><span data-name>Тостер</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="pan" data-category="dishes" data-thumb="assets/items/item.pan.png" aria-pressed="false"><img src="assets/items/item.pan.png" alt="" draggable="false"><span data-name>Сковорода</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="pillow" data-category="home" data-thumb="assets/items/item.pillow.png" aria-pressed="false"><img src="assets/items/item.pillow.png" alt="" draggable="false"><span data-name>Подушка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="450" data-item-id="mixer" data-category="drives" data-thumb="assets/items/item.mixer.png" aria-pressed="false"><img src="assets/items/item.mixer.png" alt="" draggable="false"><span data-name>Миксер</span><small>450</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="600" data-item-id="kettle" data-category="drives" data-thumb="assets/items/item.kettle.png" aria-pressed="false"><img src="assets/items/item.kettle.png" alt="" draggable="false"><span data-name>Чайник</span><small>600</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="lid" data-category="dishes" data-thumb="assets/items/item.lid.png" aria-pressed="false"><img src="assets/items/item.lid.png" alt="" draggable="false"><span data-name>Крышка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="wood-cube" data-category="home" data-thumb="assets/items/item.wood-cube.png" aria-pressed="false"><img src="assets/items/item.wood-cube.png" alt="" draggable="false"><span data-name>Кубик</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="board" data-category="home" data-thumb="assets/items/item.board.png" aria-pressed="false"><img src="assets/items/item.board.png" alt="" draggable="false"><span data-name>Доска</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="mug" data-category="dishes" data-thumb="assets/items/item.mug.png" aria-pressed="false"><img src="assets/items/item.mug.png" alt="" draggable="false"><span data-name>Кружка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="colander" data-category="dishes" data-thumb="assets/items/item.colander.png" aria-pressed="false"><img src="assets/items/item.colander.png" alt="" draggable="false"><span data-name>Дуршлаг</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="spool" data-category="home" data-thumb="assets/items/item.spool.png" aria-pressed="false"><img src="assets/items/item.spool.png" alt="" draggable="false"><span data-name>Катушка</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="yoyo" data-category="home" data-thumb="assets/items/item.yoyo.png" aria-pressed="false"><img src="assets/items/item.yoyo.png" alt="" draggable="false"><span data-name>Йо-йо</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="600" data-item-id="chainsaw" data-category="drives" data-thumb="assets/items/item.chainsaw.png" aria-pressed="false"><img src="assets/items/item.chainsaw.png" alt="" draggable="false"><span data-name>Бензопила</span><small>600</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="600" data-item-id="hamster" data-category="drives" data-thumb="assets/items/item.hamster.png" aria-pressed="false"><img src="assets/items/item.hamster.png" alt="" draggable="false"><span data-name>Хомяк</span><small>600</small></button>
+  <button type="button" class="offer" data-action="preview" data-price="180" data-item-id="tape" data-category="home" data-thumb="assets/items/item.tape.png" aria-pressed="false"><img src="assets/items/item.tape.png" alt="" draggable="false"><span data-name>Скотч</span><small>180</small></button>
+  <button type="button" class="offer" data-action="preview" data-item-id="plastic-basket" data-category="chassis" data-price="450"><img src="assets/items/chassis.plastic-basket.png" alt="" draggable="false"><span data-name>Корзинка</span><small>450</small></button>
+  <button type="button" class="offer" data-action="preview" data-item-id="wood-crate" data-category="chassis" data-price="600"><img src="assets/items/chassis.wood-crate.png" alt="" draggable="false"><span data-name>Ящик</span><small>600</small></button>
+  <button type="button" class="offer" data-action="preview" data-item-id="metal-toolbox" data-category="chassis" data-price="750"><img src="assets/items/chassis.metal-toolbox.png" alt="" draggable="false"><span data-name>Крепыш</span><small>750</small></button>
+</div>
+</section>
+<div class="purchase"><div><h3 data-item-name>Тарелка</h3><p data-item-price>180 монет</p></div><button class="control buy" type="button" data-action="buy"><svg class="icon" aria-hidden="true"><use href="#shop"></use></svg> Купить</button></div>
+<div class="feedback" data-feedback aria-live="polite"></div>
+</section>
+  </div>
+</main>
+</body>
+</html>
