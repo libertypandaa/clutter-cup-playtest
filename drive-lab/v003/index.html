@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#281c14">
+  <title>Clutter Cup · Приводы</title>
+  <link rel="icon" href="data:,">
+  <style>html,body,#app{width:100%;height:100%;margin:0;overflow:hidden;background:#281c14}#app{position:relative}#viewport{position:absolute;inset:0}#viewport canvas{display:block;width:100%;height:100%;touch-action:none}#controls{position:absolute;inset:0;pointer-events:none}#load-status{position:absolute;inset:50% 12px auto;text-align:center;color:#fff;font:16px system-ui;pointer-events:none}</style>
+  <link rel="stylesheet" href="./ui.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+  <main id="app">
+    <div id="viewport" aria-label="Интерактивная модель машины"></div>
+    <div id="controls"></div>
+    <div role="status" id="load-status">Загрузка мастерской…</div>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
+

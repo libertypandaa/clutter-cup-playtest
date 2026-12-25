@@ -1,0 +1,5742 @@
+{
+  "version": "CC-3D-004/v003/r001",
+  "source_attempt": "attempt07",
+  "coordinates": {
+    "up": "+Y",
+    "forward": "-Z",
+    "unit": "metre",
+    "rear_axis": [
+      0,
+      0.34,
+      0.74
+    ],
+    "wheel_radius": 0.34,
+    "alpha": "negative about +X for forward motion"
+  },
+  "models": {
+    "base": {
+      "file": "base.glb",
+      "sha256": "a60f03d95059568a9bc05407d527371497b0ee434c25c319a4b25feddb7ffb32",
+      "bytes": 1070160,
+      "triangles": 13935,
+      "materials": 4,
+      "textures": 0,
+      "nodes": [
+        {
+          "index": 28,
+          "name": "Base",
+          "path": "/Base",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "version": "020 v003",
+            "rear_axis_web": [
+              0.0,
+              0.34,
+              0.74
+            ],
+            "authorised_changes": "Rear L service opening and segmented rear axle; all other retained geometry unchanged"
+          },
+          "mesh": null
+        },
+        {
+          "index": 0,
+          "name": "Base_RearRoundedReinforcement",
+          "path": "/Base/Base_RearRoundedReinforcement",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "authorised_reinforcement": "Continuous rounded rear service rim; intentional joins to existing side and lower plastic",
+            "center_plane_z": 0.85,
+            "tube_radius_m": 0.01,
+            "corner_radius_m": 0.026
+          },
+          "mesh": 0
+        },
+        {
+          "index": 1,
+          "name": "Base_Static_Gloss",
+          "path": "/Base/Base_Static_Gloss",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 1
+        },
+        {
+          "index": 2,
+          "name": "Base_Static_Matte",
+          "path": "/Base/Base_Static_Matte",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 2
+        },
+        {
+          "index": 3,
+          "name": "Base_Static_TurquoisePlastic",
+          "path": "/Base/Base_Static_TurquoisePlastic",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "cut_method": "exact triangle box subtraction; local planar thickness caps",
+            "ServiceWindow_cap_triangles": 125,
+            "ServiceWindow_unclosed_cut_edges": 1,
+            "ServiceWindow_review": "Local caps cover cut; residual boundary topology retained, not watertight-certified",
+            "watertight_certified": false,
+            "cut_edge_rounding": "Hard cut edges; no destructive global bevel applied",
+            "BeltClearance_cap_triangles": 26,
+            "BeltClearance_unclosed_cut_edges": 0,
+            "BeltClearance_review": "closed cut boundary",
+            "authorised_belt_notch": "X[-.315,-.265], floor Y.255, same rear Z interval; outer lower edge Y.25 retained",
+            "authorised_window": "L aperture through rear wall and inner upper crossmember; exact +Z clipped box with local thickness caps"
+          },
+          "mesh": 3
+        },
+        {
+          "index": 4,
+          "name": "Base_StaticMetal",
+          "path": "/Base/Base_StaticMetal",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 4
+        },
+        {
+          "index": 5,
+          "name": "Base_StaticMetal.001",
+          "path": "/Base/Base_StaticMetal.001",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 5
+        },
+        {
+          "index": 6,
+          "name": "Base_StaticMetal.002",
+          "path": "/Base/Base_StaticMetal.002",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 6
+        },
+        {
+          "index": 7,
+          "name": "Base_StaticMetal.003",
+          "path": "/Base/Base_StaticMetal.003",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 7
+        },
+        {
+          "index": 8,
+          "name": "Base_StaticMetal.004",
+          "path": "/Base/Base_StaticMetal.004",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 8
+        },
+        {
+          "index": 9,
+          "name": "Base_StaticMetal.005",
+          "path": "/Base/Base_StaticMetal.005",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 9
+        },
+        {
+          "index": 10,
+          "name": "Base_StaticMetal.006",
+          "path": "/Base/Base_StaticMetal.006",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 10
+        },
+        {
+          "index": 11,
+          "name": "Base_StaticMetal.007",
+          "path": "/Base/Base_StaticMetal.007",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 11
+        },
+        {
+          "index": 12,
+          "name": "Base_StaticMetal.008",
+          "path": "/Base/Base_StaticMetal.008",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 12
+        },
+        {
+          "index": 13,
+          "name": "Base_StaticMetal.009",
+          "path": "/Base/Base_StaticMetal.009",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 13
+        },
+        {
+          "index": 14,
+          "name": "Base_StaticMetal.010",
+          "path": "/Base/Base_StaticMetal.010",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 14
+        },
+        {
+          "index": 15,
+          "name": "Base_StaticMetal.011",
+          "path": "/Base/Base_StaticMetal.011",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 15
+        },
+        {
+          "index": 16,
+          "name": "Base_StaticMetal.012",
+          "path": "/Base/Base_StaticMetal.012",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 16
+        },
+        {
+          "index": 17,
+          "name": "Base_StaticMetal.013",
+          "path": "/Base/Base_StaticMetal.013",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 17
+        },
+        {
+          "index": 19,
+          "name": "RearAxle",
+          "path": "/Base/RearAxle",
+          "local_translation": [
+            0,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "animation": "same alpha as rear wheels",
+            "shaft_gaps_x": [
+              -0.178,
+              -0.142,
+              0.142,
+              0.178
+            ]
+          },
+          "mesh": null
+        },
+        {
+          "index": 18,
+          "name": "RearAxle_Geometry",
+          "path": "/Base/RearAxle/RearAxle_Geometry",
+          "local_translation": [
+            0,
+            -0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "cut_method": "exact triangle box subtraction; local planar thickness caps",
+            "CrankGap_cap_triangles": 44,
+            "CrankGap_unclosed_cut_edges": 0,
+            "CrankGap_review": "closed cut boundary",
+            "watertight_certified": false,
+            "cut_edge_rounding": "Hard cut edges; no destructive global bevel applied"
+          },
+          "mesh": 18
+        },
+        {
+          "index": 21,
+          "name": "Wheel_FL",
+          "path": "/Base/Wheel_FL",
+          "local_translation": [
+            -0.9642176032066345,
+            0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9642176032066345,
+            0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "extras": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.34
+          },
+          "mesh": null
+        },
+        {
+          "index": 20,
+          "name": "Wheel_FL_Geometry",
+          "path": "/Base/Wheel_FL/Wheel_FL_Geometry",
+          "local_translation": [
+            0.9642176032066345,
+            -0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 19
+        },
+        {
+          "index": 23,
+          "name": "Wheel_FR",
+          "path": "/Base/Wheel_FR",
+          "local_translation": [
+            0.9642176032066345,
+            0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.9642176032066345,
+            0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "extras": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.34
+          },
+          "mesh": null
+        },
+        {
+          "index": 22,
+          "name": "Wheel_FR_Geometry",
+          "path": "/Base/Wheel_FR/Wheel_FR_Geometry",
+          "local_translation": [
+            -0.9642176032066345,
+            -0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 20
+        },
+        {
+          "index": 25,
+          "name": "Wheel_RL",
+          "path": "/Base/Wheel_RL",
+          "local_translation": [
+            -0.8100000023841858,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.8100000023841858,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.34
+          },
+          "mesh": null
+        },
+        {
+          "index": 24,
+          "name": "Wheel_RL_Geometry",
+          "path": "/Base/Wheel_RL/Wheel_RL_Geometry",
+          "local_translation": [
+            0.8100000023841858,
+            -0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 21
+        },
+        {
+          "index": 27,
+          "name": "Wheel_RR",
+          "path": "/Base/Wheel_RR",
+          "local_translation": [
+            0.8100000023841858,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.8100000023841858,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.34
+          },
+          "mesh": null
+        },
+        {
+          "index": 26,
+          "name": "Wheel_RR_Geometry",
+          "path": "/Base/Wheel_RR/Wheel_RR_Geometry",
+          "local_translation": [
+            -0.8100000023841858,
+            -0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 22
+        }
+      ]
+    },
+    "mixer": {
+      "file": "mixer.glb",
+      "sha256": "24f64c452fbfd456a977830359a307acd648cd3068f97221516101e2f454e9fd",
+      "bytes": 141244,
+      "triangles": 2808,
+      "materials": 4,
+      "textures": 0,
+      "nodes": [
+        {
+          "index": 14,
+          "name": "Mixer",
+          "path": "/Mixer",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "version": "v003",
+            "gear_ratio": 1.0,
+            "base_axle_reused": true
+          },
+          "mesh": null
+        },
+        {
+          "index": 0,
+          "name": "021 switch slider",
+          "path": "/Mixer/021 switch slider",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 0
+        },
+        {
+          "index": 1,
+          "name": "Mixer_BevelInput_L",
+          "path": "/Mixer/Mixer_BevelInput_L",
+          "local_translation": [
+            -0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "pitch_radius_m": 0.035,
+            "tooth_count": 12,
+            "pitch_cone_half_angle_deg": 45.0,
+            "cone_axis_web": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "phase_rad": 0,
+            "axis_web": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forward_rotation_sign": 1,
+            "radial_relief_scale": 0.99,
+            "contact_ray_web": [
+              0.7071067811865475,
+              0.7071067811865475,
+              0.0
+            ]
+          },
+          "mesh": 1
+        },
+        {
+          "index": 2,
+          "name": "Mixer_BevelInput_R",
+          "path": "/Mixer/Mixer_BevelInput_R",
+          "local_translation": [
+            0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "pitch_radius_m": 0.035,
+            "tooth_count": 12,
+            "pitch_cone_half_angle_deg": 45.0,
+            "cone_axis_web": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "phase_rad": 0,
+            "axis_web": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forward_rotation_sign": -1,
+            "radial_relief_scale": 0.99,
+            "contact_ray_web": [
+              -0.7071067811865475,
+              0.7071067811865475,
+              0.0
+            ]
+          },
+          "mesh": 2
+        },
+        {
+          "index": 3,
+          "name": "Mixer_BevelOutput_L",
+          "path": "/Mixer/Mixer_BevelOutput_L",
+          "local_translation": [
+            -0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "pitch_radius_m": 0.035,
+            "tooth_count": 12,
+            "pitch_cone_half_angle_deg": 45.0,
+            "cone_axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "phase_rad": 0.2617993877991494,
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "forward_rotation_sign": -1,
+            "geometry_phase_offset_x_rad": 0.1308996938995747,
+            "radial_relief_scale": 0.99,
+            "contact_ray_web": [
+              0.7071067811865475,
+              0.7071067811865475,
+              0.0
+            ]
+          },
+          "mesh": 3
+        },
+        {
+          "index": 4,
+          "name": "Mixer_BevelOutput_R",
+          "path": "/Mixer/Mixer_BevelOutput_R",
+          "local_translation": [
+            0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "pitch_radius_m": 0.035,
+            "tooth_count": 12,
+            "pitch_cone_half_angle_deg": 45.0,
+            "cone_axis_web": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "phase_rad": 0.2617993877991494,
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "forward_rotation_sign": -1,
+            "geometry_phase_offset_x_rad": 0.39269908169872414,
+            "radial_relief_scale": 0.99,
+            "contact_ray_web": [
+              -0.7071067811865475,
+              0.7071067811865475,
+              0.0
+            ]
+          },
+          "mesh": 4
+        },
+        {
+          "index": 5,
+          "name": "Mixer_Housing_1_021 Brass",
+          "path": "/Mixer/Mixer_Housing_1_021 Brass",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 5
+        },
+        {
+          "index": 6,
+          "name": "Mixer_Housing_1_021 Red enamel",
+          "path": "/Mixer/Mixer_Housing_1_021 Red enamel",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 6
+        },
+        {
+          "index": 7,
+          "name": "Mixer_Housing_1_021 Rubber",
+          "path": "/Mixer/Mixer_Housing_1_021 Rubber",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 7
+        },
+        {
+          "index": 8,
+          "name": "Mixer_RearCoupler_L",
+          "path": "/Mixer/Mixer_RearCoupler_L",
+          "local_translation": [
+            -0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.022,
+            "rest_center_web": [
+              -0.16,
+              0.34,
+              0.74
+            ],
+            "forward_rotation_sign": -1
+          },
+          "mesh": 8
+        },
+        {
+          "index": 9,
+          "name": "Mixer_RearCoupler_R",
+          "path": "/Mixer/Mixer_RearCoupler_R",
+          "local_translation": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.022,
+            "rest_center_web": [
+              0.16,
+              0.34,
+              0.74
+            ],
+            "forward_rotation_sign": -1
+          },
+          "mesh": 9
+        },
+        {
+          "index": 11,
+          "name": "Mixer_Whisk_L",
+          "path": "/Mixer/Mixer_Whisk_L",
+          "local_translation": [
+            -0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forward_rotation_sign": 1
+          },
+          "mesh": null
+        },
+        {
+          "index": 10,
+          "name": "Mixer_Whisk_L_Housing_1_021 Steel",
+          "path": "/Mixer/Mixer_Whisk_L/Mixer_Whisk_L_Housing_1_021 Steel",
+          "local_translation": [
+            0.08500000089406967,
+            -0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 10
+        },
+        {
+          "index": 13,
+          "name": "Mixer_Whisk_R",
+          "path": "/Mixer/Mixer_Whisk_R",
+          "local_translation": [
+            0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.08500000089406967,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forward_rotation_sign": -1
+          },
+          "mesh": null
+        },
+        {
+          "index": 12,
+          "name": "Mixer_Whisk_R_Housing_1_021 Steel",
+          "path": "/Mixer/Mixer_Whisk_R/Mixer_Whisk_R_Housing_1_021 Steel",
+          "local_translation": [
+            -0.08500000089406967,
+            -0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 11
+        }
+      ]
+    },
+    "kettle": {
+      "file": "kettle.glb",
+      "sha256": "abbc6f620ba7c7ea3e62de8ca561724d3d33799dcd106d80e956e53815a7e33c",
+      "bytes": 147376,
+      "triangles": 3152,
+      "materials": 8,
+      "textures": 0,
+      "nodes": [
+        {
+          "index": 30,
+          "name": "Kettle",
+          "path": "/Kettle",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "version": "v003",
+            "gauge_stem_pressure_contact_web": [
+              0.18,
+              0.855,
+              0.61
+            ],
+            "rod_length_m": 0.15,
+            "crank_radius_m": 0.045,
+            "phase_difference_rad": 1.5707963267948966,
+            "required_axle_gap_centers_x": [
+              -0.16,
+              0.16
+            ],
+            "required_axle_gap_halfwidth_m": 0.018,
+            "kinematics": "theta=wheelAngle+phase_rad; pin=(x,.34+.045*cos(theta),.74+.045*sin(theta)); slider=(x,pin.y+sqrt(.150^2-(pin.z-.74)^2),.74); rod aim rest_direction at slider-pin"
+          },
+          "mesh": null
+        },
+        {
+          "index": 0,
+          "name": "012/Static_Gloss",
+          "path": "/Kettle/012/Static_Gloss",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 0
+        },
+        {
+          "index": 1,
+          "name": "012/Static_Matte.001",
+          "path": "/Kettle/012/Static_Matte.001",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 1
+        },
+        {
+          "index": 2,
+          "name": "012/Static_Metal",
+          "path": "/Kettle/012/Static_Metal",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 2
+        },
+        {
+          "index": 3,
+          "name": "022 gauge face",
+          "path": "/Kettle/022 gauge face",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 3
+        },
+        {
+          "index": 6,
+          "name": "Kettle_Crank_L",
+          "path": "/Kettle/Kettle_Crank_L",
+          "local_translation": [
+            -0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "phase_rad": 0.0,
+            "crank_radius_m": 0.045,
+            "phase_zero_pin_web": [
+              -0.16,
+              0.385,
+              0.74
+            ],
+            "forward_rotation_sign": -1
+          },
+          "mesh": null
+        },
+        {
+          "index": 4,
+          "name": "022 eccentric crank pin",
+          "path": "/Kettle/Kettle_Crank_L/022 eccentric crank pin",
+          "local_translation": [
+            0.1599999964237213,
+            -0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 4
+        },
+        {
+          "index": 5,
+          "name": "Kettle_Crank_L_Housing_1_022 Brass",
+          "path": "/Kettle/Kettle_Crank_L/Kettle_Crank_L_Housing_1_022 Brass",
+          "local_translation": [
+            -0.030000001192092896,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.1899999976158142,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.045,
+            "rest_center_web": [
+              -0.19,
+              0.34,
+              0.74
+            ]
+          },
+          "mesh": 5
+        },
+        {
+          "index": 9,
+          "name": "Kettle_Crank_R",
+          "path": "/Kettle/Kettle_Crank_R",
+          "local_translation": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "phase_rad": 1.5707963267948966,
+            "crank_radius_m": 0.045,
+            "phase_zero_pin_web": [
+              0.16,
+              0.34,
+              0.785
+            ],
+            "forward_rotation_sign": -1
+          },
+          "mesh": null
+        },
+        {
+          "index": 7,
+          "name": "022 eccentric crank pin.001",
+          "path": "/Kettle/Kettle_Crank_R/022 eccentric crank pin.001",
+          "local_translation": [
+            -0.1599999964237213,
+            -0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 6
+        },
+        {
+          "index": 8,
+          "name": "Kettle_Crank_R_Housing_1_022 Brass",
+          "path": "/Kettle/Kettle_Crank_R/Kettle_Crank_R_Housing_1_022 Brass",
+          "local_translation": [
+            -0.030000001192092896,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.12999999523162842,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.045,
+            "rest_center_web": [
+              0.13,
+              0.34,
+              0.74
+            ]
+          },
+          "mesh": 7
+        },
+        {
+          "index": 11,
+          "name": "Kettle_GaugeNeedle",
+          "path": "/Kettle/Kettle_GaugeNeedle",
+          "local_translation": [
+            0.054999999701976776,
+            0.9649999737739563,
+            0.7239999771118164
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.054999999701976776,
+            0.9649999737739563,
+            0.7239999771118164
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "mesh": null
+        },
+        {
+          "index": 10,
+          "name": "022 needle",
+          "path": "/Kettle/Kettle_GaugeNeedle/022 needle",
+          "local_translation": [
+            -0.054999999701976776,
+            -0.9649999737739563,
+            -0.7239999771118164
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 8
+        },
+        {
+          "index": 12,
+          "name": "Kettle_Housing_1_022 Brass",
+          "path": "/Kettle/Kettle_Housing_1_022 Brass",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 9
+        },
+        {
+          "index": 13,
+          "name": "Kettle_Housing_1_022 Copper",
+          "path": "/Kettle/Kettle_Housing_1_022 Copper",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 10
+        },
+        {
+          "index": 16,
+          "name": "Kettle_Lid",
+          "path": "/Kettle/Kettle_Lid",
+          "local_translation": [
+            -0.02500000037252903,
+            0.8999999761581421,
+            0.5099999904632568
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.02500000037252903,
+            0.8999999761581421,
+            0.5099999904632568
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "mesh": null
+        },
+        {
+          "index": 14,
+          "name": "022 lid",
+          "path": "/Kettle/Kettle_Lid/022 lid",
+          "local_translation": [
+            0.02500000037252903,
+            -0.8999999761581421,
+            -0.5099999904632568
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 11
+        },
+        {
+          "index": 15,
+          "name": "022 lid knob",
+          "path": "/Kettle/Kettle_Lid/022 lid knob",
+          "local_translation": [
+            0.02500000037252903,
+            -0.8999999761581421,
+            -0.5099999904632568
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 12
+        },
+        {
+          "index": 19,
+          "name": "Kettle_Piston_L",
+          "path": "/Kettle/Kettle_Piston_L",
+          "local_translation": [
+            -0.1599999964237213,
+            0.5350000262260437,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.1599999964237213,
+            0.5350000262260437,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "travel_min_y_m": 0.445,
+            "travel_max_y_m": 0.535,
+            "stroke_m": 0.09,
+            "rest_joint_web": [
+              -0.16,
+              0.535,
+              0.74
+            ]
+          },
+          "mesh": null
+        },
+        {
+          "index": 17,
+          "name": "022 piston pin",
+          "path": "/Kettle/Kettle_Piston_L/022 piston pin",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.1599999964237213,
+            0.5350000262260437,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.012,
+            "rest_center_web": [
+              -0.16,
+              0.535,
+              0.74
+            ]
+          },
+          "mesh": 13
+        },
+        {
+          "index": 18,
+          "name": "022 vertical chrome shaft",
+          "path": "/Kettle/Kettle_Piston_L/022 vertical chrome shaft",
+          "local_translation": [
+            0.1599999964237213,
+            -0.5350000262260437,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 14
+        },
+        {
+          "index": 22,
+          "name": "Kettle_Piston_R",
+          "path": "/Kettle/Kettle_Piston_R",
+          "local_translation": [
+            0.1599999964237213,
+            0.483090877532959,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.1599999964237213,
+            0.483090877532959,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "travel_min_y_m": 0.445,
+            "travel_max_y_m": 0.535,
+            "stroke_m": 0.09,
+            "rest_joint_web": [
+              0.16,
+              0.4830908802125419,
+              0.74
+            ]
+          },
+          "mesh": null
+        },
+        {
+          "index": 20,
+          "name": "022 piston pin.001",
+          "path": "/Kettle/Kettle_Piston_R/022 piston pin.001",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.1599999964237213,
+            0.483090877532959,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.012,
+            "rest_center_web": [
+              0.16,
+              0.4830908802125419,
+              0.74
+            ]
+          },
+          "mesh": 15
+        },
+        {
+          "index": 21,
+          "name": "022 vertical chrome shaft.001",
+          "path": "/Kettle/Kettle_Piston_R/022 vertical chrome shaft.001",
+          "local_translation": [
+            -0.1599999964237213,
+            -0.483090877532959,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 16
+        },
+        {
+          "index": 24,
+          "name": "Kettle_Rod_L",
+          "path": "/Kettle/Kettle_Rod_L",
+          "local_translation": [
+            -0.1599999964237213,
+            0.38499999046325684,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.1599999964237213,
+            0.38499999046325684,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "length_m": 0.15,
+            "endpoint_web": [
+              -0.16,
+              0.535,
+              0.74
+            ],
+            "rest_direction_web": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "phase_rad": 0.0
+          },
+          "mesh": null
+        },
+        {
+          "index": 23,
+          "name": "022 short connecting rod",
+          "path": "/Kettle/Kettle_Rod_L/022 short connecting rod",
+          "local_translation": [
+            0.1599999964237213,
+            -0.38499999046325684,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 17
+        },
+        {
+          "index": 26,
+          "name": "Kettle_Rod_R",
+          "path": "/Kettle/Kettle_Rod_R",
+          "local_translation": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7850000262260437
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7850000262260437
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "length_m": 0.15,
+            "endpoint_web": [
+              0.16,
+              0.4830908802125419,
+              0.74
+            ],
+            "rest_direction_web": [
+              0.0,
+              0.9539391398429871,
+              -0.3000001013278961
+            ],
+            "phase_rad": 1.5707963267948966
+          },
+          "mesh": null
+        },
+        {
+          "index": 25,
+          "name": "022 short connecting rod.001",
+          "path": "/Kettle/Kettle_Rod_R/022 short connecting rod.001",
+          "local_translation": [
+            -0.1599999964237213,
+            -0.3400000035762787,
+            -0.7850000262260437
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 18
+        },
+        {
+          "index": 27,
+          "name": "Kettle_SteamSocket",
+          "path": "/Kettle/Kettle_SteamSocket",
+          "local_translation": [
+            0.23999999463558197,
+            0.9649999737739563,
+            0.6700000166893005
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.23999999463558197,
+            0.9649999737739563,
+            0.6700000166893005
+          ],
+          "extras": {
+            "direction_web": [
+              0.25,
+              1.0,
+              0.1
+            ]
+          },
+          "mesh": null
+        },
+        {
+          "index": 29,
+          "name": "Kettle_Valve",
+          "path": "/Kettle/Kettle_Valve",
+          "local_translation": [
+            0.23999999463558197,
+            0.9399999976158142,
+            0.6700000166893005
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.23999999463558197,
+            0.9399999976158142,
+            0.6700000166893005
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          "mesh": null
+        },
+        {
+          "index": 28,
+          "name": "022 valve",
+          "path": "/Kettle/Kettle_Valve/022 valve",
+          "local_translation": [
+            -0.23999999463558197,
+            -0.9399999976158142,
+            -0.6700000166893005
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 19
+        }
+      ]
+    },
+    "saw": {
+      "file": "saw.glb",
+      "sha256": "72b57be57c1c3d181ea883ffdf4796cad00bf85c1000f269abf49d62228b2a54",
+      "bytes": 351712,
+      "triangles": 5984,
+      "materials": 5,
+      "textures": 0,
+      "nodes": [
+        {
+          "index": 23,
+          "name": "Saw",
+          "path": "/Saw",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "id": "023",
+            "version": "v003",
+            "mount_contact_web": [
+              -0.51,
+              0.683557,
+              0.6
+            ],
+            "mount_contact_evidence": "Vertical triangle rays on actual layout04 base: X-.50 and-.52,Z.60; highest plastic Y.683557. Saddle lower face Y.677 creates deliberate 6.56mm seating overlap.",
+            "rear_axle_web": [
+              -0.949999988079071,
+              0.3400000035762787,
+              0.7400000095367432
+            ],
+            "chain_plane_x": -0.95,
+            "single_closed_chain": true,
+            "engine_to_wheel_ratio": 2.5,
+            "hub_independent_of_plate": true,
+            "shared_wheel_phase": "Wheel_RL; ring angle equals left rear wheel angle, drive angle = 2.5 * wheel angle",
+            "motor_center_web": [
+              -0.949999988079071,
+              0.8323369026184082,
+              0.7400000095367432
+            ],
+            "chain_width_m": 0.028,
+            "nominal_clearance_ceramic_m": 0.076,
+            "nominal_clearance_plastic_m": 0.296,
+            "mount_revision": "Approved outer face of same left wheel; chain inner edge X-.936 clears hub end X-.915 by .021 except direct HubSeat"
+          },
+          "mesh": null
+        },
+        {
+          "index": 0,
+          "name": "Saw_AxleCoupler_L",
+          "path": "/Saw/Saw_AxleCoupler_L",
+          "local_translation": [
+            -0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.022,
+            "rest_center_web": [
+              -0.16,
+              0.34,
+              0.74
+            ],
+            "forward_rotation_sign": -1.0,
+            "shared_phase_node": "Wheel_RL",
+            "angle_ratio_to_wheel": 1.0,
+            "endpoints_web": [
+              -0.178,
+              0.34,
+              0.74,
+              -0.14200000000000002,
+              0.34,
+              0.74
+            ],
+            "role": "Rotating straight coupler across approved common rear-shaft gap"
+          },
+          "mesh": 0
+        },
+        {
+          "index": 1,
+          "name": "Saw_AxleCoupler_R",
+          "path": "/Saw/Saw_AxleCoupler_R",
+          "local_translation": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.022,
+            "rest_center_web": [
+              0.16,
+              0.34,
+              0.74
+            ],
+            "forward_rotation_sign": -1.0,
+            "shared_phase_node": "Wheel_RL",
+            "angle_ratio_to_wheel": 1.0,
+            "endpoints_web": [
+              0.14200000000000002,
+              0.34,
+              0.74,
+              0.178,
+              0.34,
+              0.74
+            ],
+            "role": "Rotating straight coupler across approved common rear-shaft gap"
+          },
+          "mesh": 1
+        },
+        {
+          "index": 2,
+          "name": "Saw_BarMount",
+          "path": "/Saw/Saw_BarMount",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 2
+        },
+        {
+          "index": 3,
+          "name": "Saw_ChainLinks",
+          "path": "/Saw/Saw_ChainLinks",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "closed_path_web": [
+              -0.949999988079071,
+              0.8478259444236755,
+              0.6704012751579285,
+              -0.949999988079071,
+              0.8545732498168945,
+              0.6722546219825745,
+              -0.949999988079071,
+              0.8611063957214355,
+              0.6747604012489319,
+              -0.949999988079071,
+              0.8673624396324158,
+              0.6778944134712219,
+              -0.949999988079071,
+              0.8732811808586121,
+              0.6816266179084778,
+              -0.949999988079071,
+              0.8788056373596191,
+              0.6859208941459656,
+              -0.949999988079071,
+              0.8838825821876526,
+              0.6907360553741455,
+              -0.949999988079071,
+              0.8884630799293518,
+              0.6960256099700928,
+              -0.949999988079071,
+              0.892503023147583,
+              0.701738715171814,
+              -0.949999988079071,
+              0.8959636092185974,
+              0.7078202962875366,
+              -0.949999988079071,
+              0.898811399936676,
+              0.7142117023468018,
+              -0.949999988079071,
+              0.9010189771652222,
+              0.7208515405654907,
+              -0.949999988079071,
+              0.9025651216506958,
+              0.7276757955551147,
+              -0.949999988079071,
+              0.9034349322319031,
+              0.7346186637878418,
+              -0.949999988079071,
+              0.9036200642585754,
+              0.7416134476661682,
+              -0.949999988079071,
+              0.9031186699867249,
+              0.7485926151275635,
+              -0.949999988079071,
+              0.9019356369972229,
+              0.7554890513420105,
+              -0.949999988079071,
+              0.9000822901725769,
+              0.7622363567352295,
+              -0.949999988079071,
+              0.8975765109062195,
+              0.7687695026397705,
+              -0.949999988079071,
+              0.8944424986839294,
+              0.7750255465507507,
+              -0.949999988079071,
+              0.8907102942466736,
+              0.780944287776947,
+              -0.949999988079071,
+              0.8864160180091858,
+              0.7864687442779541,
+              -0.949999988079071,
+              0.8816008567810059,
+              0.7915456891059875,
+              -0.949999988079071,
+              0.8763113021850586,
+              0.7961261868476868,
+              -0.949999988079071,
+              0.8705981969833374,
+              0.800166130065918,
+              -0.949999988079071,
+              0.8645166158676147,
+              0.8036267161369324,
+              -0.949999988079071,
+              0.8581252098083496,
+              0.806474506855011,
+              -0.949999988079071,
+              0.8514853715896606,
+              0.8086820840835571,
+              -0.949999988079071,
+              0.8446759581565857,
+              0.8102997541427612,
+              -0.949999988079071,
+              0.8378430604934692,
+              0.811820387840271,
+              -0.949999988079071,
+              0.8310102224349976,
+              0.8133410215377808,
+              -0.949999988079071,
+              0.8241773843765259,
+              0.8148616552352905,
+              -0.9500000476837158,
+              0.817344605922699,
+              0.8163823485374451,
+              -0.949999988079071,
+              0.8105117678642273,
+              0.8179029822349548,
+              -0.949999988079071,
+              0.8036788702011108,
+              0.8194236159324646,
+              -0.949999988079071,
+              0.7968460321426392,
+              0.8209442496299744,
+              -0.949999988079071,
+              0.7900131940841675,
+              0.8224648237228394,
+              -0.949999988079071,
+              0.7831803560256958,
+              0.8239854574203491,
+              -0.949999988079071,
+              0.7763475179672241,
+              0.8255061507225037,
+              -0.949999988079071,
+              0.7695146799087524,
+              0.8270267844200134,
+              -0.9500000476837158,
+              0.7626818418502808,
+              0.8285474181175232,
+              -0.949999988079071,
+              0.7558490037918091,
+              0.830068051815033,
+              -0.949999988079071,
+              0.7490161657333374,
+              0.831588625907898,
+              -0.9499999284744263,
+              0.7421833276748657,
+              0.8331093192100525,
+              -0.949999988079071,
+              0.7353505492210388,
+              0.8346299529075623,
+              -0.949999988079071,
+              0.7285176515579224,
+              0.836150586605072,
+              -0.9499999284744263,
+              0.7216848731040955,
+              0.8376712203025818,
+              -0.949999988079071,
+              0.714851975440979,
+              0.8391919136047363,
+              -0.9500000476837158,
+              0.7080191373825073,
+              0.8407125473022461,
+              -0.9499999284744263,
+              0.7011862993240356,
+              0.8422330617904663,
+              -0.949999988079071,
+              0.6943535208702087,
+              0.8437537550926208,
+              -0.9500000476837158,
+              0.6875206232070923,
+              0.8452743887901306,
+              -0.949999988079071,
+              0.6806877851486206,
+              0.8467950224876404,
+              -0.949999988079071,
+              0.6738549470901489,
+              0.8483157157897949,
+              -0.9499999284744263,
+              0.6670221090316772,
+              0.8498363494873047,
+              -0.949999988079071,
+              0.6601892709732056,
+              0.8513569235801697,
+              -0.9500000476837158,
+              0.6533564329147339,
+              0.8528776168823242,
+              -0.9499999284744263,
+              0.6465235948562622,
+              0.8543981909751892,
+              -0.949999988079071,
+              0.6396907567977905,
+              0.855918824672699,
+              -0.9500000476837158,
+              0.6328579187393188,
+              0.8574395179748535,
+              -0.949999988079071,
+              0.6260250806808472,
+              0.8589601516723633,
+              -0.949999988079071,
+              0.6191922426223755,
+              0.8604807257652283,
+              -0.949999988079071,
+              0.6123594045639038,
+              0.8620014190673828,
+              -0.949999988079071,
+              0.6055265665054321,
+              0.8635220527648926,
+              -0.949999988079071,
+              0.5986937284469604,
+              0.8650426864624023,
+              -0.9500000476837158,
+              0.5918608903884888,
+              0.8665633201599121,
+              -0.949999988079071,
+              0.5850280523300171,
+              0.8680839538574219,
+              -0.9499999284744263,
+              0.5781952142715454,
+              0.8696045875549316,
+              -0.9500000476837158,
+              0.5713623762130737,
+              0.8711252212524414,
+              -0.949999988079071,
+              0.5645295977592468,
+              0.8726458549499512,
+              -0.9499999284744263,
+              0.5576967000961304,
+              0.8741664886474609,
+              -0.949999988079071,
+              0.5508638620376587,
+              0.8756871223449707,
+              -0.949999988079071,
+              0.5440310835838318,
+              0.8772077560424805,
+              -0.9500000476837158,
+              0.5371981859207153,
+              0.8787283897399902,
+              -0.949999988079071,
+              0.5303653478622437,
+              0.8802490234375,
+              -0.9499999284744263,
+              0.523532509803772,
+              0.8817696571350098,
+              -0.9500000476837158,
+              0.5166996717453003,
+              0.8832902908325195,
+              -0.949999988079071,
+              0.5098668932914734,
+              0.8848109245300293,
+              -0.9499999284744263,
+              0.5030339956283569,
+              0.8863315582275391,
+              -0.949999988079071,
+              0.49620115756988525,
+              0.8878521919250488,
+              -0.949999988079071,
+              0.48936837911605835,
+              0.8893728256225586,
+              -0.9499999284744263,
+              0.4825355112552643,
+              0.8908934593200684,
+              -0.949999988079071,
+              0.4757026731967926,
+              0.8924140930175781,
+              -0.949999988079071,
+              0.4688698649406433,
+              0.8939347267150879,
+              -0.9500000476837158,
+              0.46203699707984924,
+              0.8954553604125977,
+              -0.949999988079071,
+              0.45520415902137756,
+              0.8969759941101074,
+              -0.949999988079071,
+              0.4483712911605835,
+              0.8984966278076172,
+              -0.949999988079071,
+              0.4415385127067566,
+              0.900017261505127,
+              -0.949999988079071,
+              0.4347056448459625,
+              0.9015379548072815,
+              -0.949999988079071,
+              0.42787280678749084,
+              0.9030585289001465,
+              -0.949999988079071,
+              0.42103999853134155,
+              0.9045791625976562,
+              -0.949999988079071,
+              0.4142071306705475,
+              0.906099796295166,
+              -0.9500000476837158,
+              0.4073743224143982,
+              0.9076204299926758,
+              -0.949999988079071,
+              0.4005414545536041,
+              0.9091410636901855,
+              -0.949999988079071,
+              0.39370861649513245,
+              0.9106617569923401,
+              -0.949999988079071,
+              0.38687580823898315,
+              0.9121823906898499,
+              -0.949999988079071,
+              0.3800429403781891,
+              0.9137029647827148,
+              -0.949999988079071,
+              0.37319159507751465,
+              0.9151360988616943,
+              -0.949999988079071,
+              0.36629021167755127,
+              0.9163041114807129,
+              -0.949999988079071,
+              0.35934826731681824,
+              0.9172003269195557,
+              -0.949999988079071,
+              0.3523764908313751,
+              0.9178233742713928,
+              -0.949999988079071,
+              0.3453856408596039,
+              0.9181721806526184,
+              -0.949999988079071,
+              0.3383864760398865,
+              0.9182462692260742,
+              -0.949999988079071,
+              0.33138981461524963,
+              0.9180454611778259,
+              -0.949999988079071,
+              0.3244064152240753,
+              0.917570173740387,
+              -0.949999988079071,
+              0.31744706630706787,
+              0.9168210625648499,
+              -0.949999988079071,
+              0.31052249670028687,
+              0.9157993197441101,
+              -0.949999988079071,
+              0.3036433756351471,
+              0.9145064949989319,
+              -0.949999988079071,
+              0.2968203127384186,
+              0.9129446148872375,
+              -0.949999988079071,
+              0.2900638282299042,
+              0.9111160635948181,
+              -0.949999988079071,
+              0.2833843231201172,
+              0.909023642539978,
+              -0.949999988079071,
+              0.27679213881492615,
+              0.9066706299781799,
+              -0.949999988079071,
+              0.27029740810394287,
+              0.9040606021881104,
+              -0.949999988079071,
+              0.263910174369812,
+              0.9011975526809692,
+              -0.949999988079071,
+              0.2576402425765991,
+              0.8980860710144043,
+              -0.949999988079071,
+              0.2514973282814026,
+              0.8947307467460632,
+              -0.949999988079071,
+              0.24549084901809692,
+              0.8911368250846863,
+              -0.949999988079071,
+              0.2396301031112671,
+              0.8873099088668823,
+              -0.949999988079071,
+              0.23392413556575775,
+              0.8832558393478394,
+              -0.949999988079071,
+              0.2283817082643509,
+              0.8789808750152588,
+              -0.949999988079071,
+              0.22301140427589417,
+              0.8744915723800659,
+              -0.949999988079071,
+              0.21782147884368896,
+              0.8697949647903442,
+              -0.949999988079071,
+              0.21281994879245758,
+              0.8648982048034668,
+              -0.949999988079071,
+              0.20801451802253723,
+              0.8598088026046753,
+              -0.949999988079071,
+              0.20341260731220245,
+              0.8545347452163696,
+              -0.949999988079071,
+              0.19902129471302032,
+              0.8490840196609497,
+              -0.949999988079071,
+              0.19484736025333405,
+              0.8434651494026184,
+              -0.949999988079071,
+              0.19089724123477936,
+              0.8376867175102234,
+              -0.949999988079071,
+              0.18717704713344574,
+              0.831757664680481,
+              -0.949999988079071,
+              0.18369247019290924,
+              0.8256871104240417,
+              -0.949999988079071,
+              0.18044891953468323,
+              0.8194844126701355,
+              -0.949999988079071,
+              0.17745138704776764,
+              0.8131592273712158,
+              -0.949999988079071,
+              0.17470449209213257,
+              0.8067212104797363,
+              -0.949999988079071,
+              0.17221246659755707,
+              0.8001802563667297,
+              -0.949999988079071,
+              0.16997915506362915,
+              0.7935465574264526,
+              -0.949999988079071,
+              0.1680080145597458,
+              0.7868303060531616,
+              -0.949999988079071,
+              0.16630205512046814,
+              0.7800418138504028,
+              -0.949999988079071,
+              0.1648639440536499,
+              0.7731915712356567,
+              -0.949999988079071,
+              0.16369587182998657,
+              0.7662901878356934,
+              -0.949999988079071,
+              0.1627996563911438,
+              0.7593482732772827,
+              -0.949999988079071,
+              0.16217665374279022,
+              0.7523764967918396,
+              -0.949999988079071,
+              0.16182784736156464,
+              0.7453856468200684,
+              -0.949999988079071,
+              0.16175377368927002,
+              0.7383864521980286,
+              -0.949999988079071,
+              0.16195455193519592,
+              0.7313898205757141,
+              -0.949999988079071,
+              0.1624298393726349,
+              0.7244064211845398,
+              -0.949999988079071,
+              0.1631789356470108,
+              0.71744704246521,
+              -0.949999988079071,
+              0.16420069336891174,
+              0.710522472858429,
+              -0.949999988079071,
+              0.16549350321292877,
+              0.7036433815956116,
+              -0.949999988079071,
+              0.1670553982257843,
+              0.6968203186988831,
+              -0.949999988079071,
+              0.16888396441936493,
+              0.6900638341903687,
+              -0.949999988079071,
+              0.17097637057304382,
+              0.683384358882904,
+              -0.949999988079071,
+              0.1733293980360031,
+              0.6767921447753906,
+              -0.949999988079071,
+              0.1759394407272339,
+              0.6702974438667297,
+              -0.949999988079071,
+              0.17880243062973022,
+              0.6639101505279541,
+              -0.949999988079071,
+              0.18191397190093994,
+              0.6576402187347412,
+              -0.949999988079071,
+              0.185269296169281,
+              0.6514973044395447,
+              -0.949999988079071,
+              0.18886317312717438,
+              0.645490825176239,
+              -0.949999988079071,
+              0.19269010424613953,
+              0.6396300792694092,
+              -0.949999988079071,
+              0.1967441886663437,
+              0.633924126625061,
+              -0.949999988079071,
+              0.20101915299892426,
+              0.6283817291259766,
+              -0.949999988079071,
+              0.20550841093063354,
+              0.6230114102363586,
+              -0.949999988079071,
+              0.2102050483226776,
+              0.617821455001831,
+              -0.949999988079071,
+              0.21510182321071625,
+              0.6128199696540833,
+              -0.949999988079071,
+              0.22019118070602417,
+              0.6080145239830017,
+              -0.949999988079071,
+              0.22546528279781342,
+              0.6034126281738281,
+              -0.949999988079071,
+              0.23091596364974976,
+              0.599021315574646,
+              -0.949999988079071,
+              0.23653487861156464,
+              0.5948473811149597,
+              -0.949999988079071,
+              0.24231331050395966,
+              0.590897262096405,
+              -0.949999988079071,
+              0.24824237823486328,
+              0.587177038192749,
+              -0.949999988079071,
+              0.2543129026889801,
+              0.5836924910545349,
+              -0.949999988079071,
+              0.26051557064056396,
+              0.5804489254951477,
+              -0.949999988079071,
+              0.2668408155441284,
+              0.5774514079093933,
+              -0.949999988079071,
+              0.2732788324356079,
+              0.5747045278549194,
+              -0.949999988079071,
+              0.2798197567462921,
+              0.5722124576568604,
+              -0.949999988079071,
+              0.2864534556865692,
+              0.569979190826416,
+              -0.949999988079071,
+              0.2931697368621826,
+              0.5680080056190491,
+              -0.949999988079071,
+              0.299958199262619,
+              0.5663020610809326,
+              -0.949999988079071,
+              0.3068084120750427,
+              0.564863920211792,
+              -0.949999988079071,
+              0.3137098252773285,
+              0.5636959075927734,
+              -0.949999988079071,
+              0.3206517696380615,
+              0.5627996921539307,
+              -0.949999988079071,
+              0.32762351632118225,
+              0.5621766448020935,
+              -0.949999988079071,
+              0.3346143960952759,
+              0.5618278384208679,
+              -0.949999988079071,
+              0.3416135311126709,
+              0.5617537498474121,
+              -0.949999988079071,
+              0.3486102223396301,
+              0.5619545578956604,
+              -0.949999988079071,
+              0.35559359192848206,
+              0.5624298453330994,
+              -0.949999988079071,
+              0.3625529408454895,
+              0.5631789565086365,
+              -0.949999988079071,
+              0.3694775402545929,
+              0.5642006993293762,
+              -0.949999988079071,
+              0.37635666131973267,
+              0.5654935240745544,
+              -0.949999988079071,
+              0.3831929862499237,
+              0.5669980645179749,
+              -0.949999988079071,
+              0.3900258243083954,
+              0.5685186982154846,
+              -0.949999988079071,
+              0.39685869216918945,
+              0.5700393319129944,
+              -0.949999988079071,
+              0.40369147062301636,
+              0.5715599656105042,
+              -0.9499999284744263,
+              0.4105243384838104,
+              0.5730806589126587,
+              -0.949999988079071,
+              0.4173572063446045,
+              0.5746012926101685,
+              -0.949999988079071,
+              0.4241900146007538,
+              0.5761218667030334,
+              -0.949999988079071,
+              0.43102285265922546,
+              0.5776425004005432,
+              -0.949999988079071,
+              0.43785569071769714,
+              0.579163134098053,
+              -0.949999988079071,
+              0.4446885287761688,
+              0.5806837677955627,
+              -0.949999988079071,
+              0.4515213966369629,
+              0.5822044014930725,
+              -0.949999988079071,
+              0.4583541750907898,
+              0.5837250351905823,
+              -0.9500000476837158,
+              0.46518704295158386,
+              0.585245668888092,
+              -0.949999988079071,
+              0.47201985120773315,
+              0.5867663025856018,
+              -0.949999988079071,
+              0.47885268926620483,
+              0.5882869958877563,
+              -0.9499999284744263,
+              0.4856855571269989,
+              0.5898076295852661,
+              -0.949999988079071,
+              0.4925183951854706,
+              0.5913282632827759,
+              -0.949999988079071,
+              0.4993512034416199,
+              0.5928488969802856,
+              -0.9499999284744263,
+              0.5061841011047363,
+              0.5943694710731506,
+              -0.949999988079071,
+              0.513016939163208,
+              0.5958901643753052,
+              -0.9500000476837158,
+              0.5198497176170349,
+              0.5974107980728149,
+              -0.9499999284744263,
+              0.5266826152801514,
+              0.5989314317703247,
+              -0.949999988079071,
+              0.533515453338623,
+              0.6004520654678345,
+              -0.9499999284744263,
+              0.54034823179245,
+              0.6019726991653442,
+              -0.949999988079071,
+              0.5471810698509216,
+              0.603493332862854,
+              -0.949999988079071,
+              0.5540139675140381,
+              0.6050139665603638,
+              -0.9499999284744263,
+              0.560846745967865,
+              0.6065346002578735,
+              -0.949999988079071,
+              0.5676795840263367,
+              0.6080552339553833,
+              -0.9500000476837158,
+              0.5745124816894531,
+              0.6095758676528931,
+              -0.9499999284744263,
+              0.58134526014328,
+              0.6110965013504028,
+              -0.949999988079071,
+              0.5881781578063965,
+              0.6126171350479126,
+              -0.9500000476837158,
+              0.5950109362602234,
+              0.6141377687454224,
+              -0.949999988079071,
+              0.6018437743186951,
+              0.6156584024429321,
+              -0.949999988079071,
+              0.6086766123771667,
+              0.6171790361404419,
+              -0.949999988079071,
+              0.6155094504356384,
+              0.6186996698379517,
+              -0.949999988079071,
+              0.6223422884941101,
+              0.6202203035354614,
+              -0.9499999284744263,
+              0.6291751265525818,
+              0.6217409372329712,
+              -0.9500000476837158,
+              0.6360080242156982,
+              0.623261570930481,
+              -0.949999988079071,
+              0.6428408026695251,
+              0.6247822046279907,
+              -0.9499999284744263,
+              0.6496736407279968,
+              0.6263028383255005,
+              -0.9500000476837158,
+              0.6565065383911133,
+              0.6278234720230103,
+              -0.949999988079071,
+              0.663339376449585,
+              0.62934410572052,
+              -0.9499999284744263,
+              0.6701721549034119,
+              0.6308647394180298,
+              -0.949999988079071,
+              0.6770049929618835,
+              0.6323853731155396,
+              -0.949999988079071,
+              0.6838378310203552,
+              0.6339060068130493,
+              -0.9500000476837158,
+              0.6906706690788269,
+              0.6354266405105591,
+              -0.949999988079071,
+              0.6975035667419434,
+              0.6369472742080688,
+              -0.9499999284744263,
+              0.704336404800415,
+              0.6384679079055786,
+              -0.9500000476837158,
+              0.7111691832542419,
+              0.6399885416030884,
+              -0.949999988079071,
+              0.7180020213127136,
+              0.6415091753005981,
+              -0.9499999284744263,
+              0.7248348593711853,
+              0.6430298089981079,
+              -0.949999988079071,
+              0.7316677570343018,
+              0.6445504426956177,
+              -0.949999988079071,
+              0.7385005354881287,
+              0.6460710763931274,
+              -0.9499999284744263,
+              0.7453334331512451,
+              0.6475917100906372,
+              -0.949999988079071,
+              0.7521661520004272,
+              0.6491124033927917,
+              -0.949999988079071,
+              0.7589990496635437,
+              0.6506330370903015,
+              -0.9500000476837158,
+              0.7658318877220154,
+              0.6521536707878113,
+              -0.949999988079071,
+              0.7726647257804871,
+              0.653674304485321,
+              -0.949999988079071,
+              0.7794975638389587,
+              0.6551949381828308,
+              -0.949999988079071,
+              0.7863304018974304,
+              0.6567155718803406,
+              -0.949999988079071,
+              0.7931632399559021,
+              0.6582361459732056,
+              -0.949999988079071,
+              0.7999960780143738,
+              0.6597568392753601,
+              -0.949999988079071,
+              0.8068289160728455,
+              0.6612774729728699,
+              -0.949999988079071,
+              0.8136617541313171,
+              0.6627980470657349,
+              -0.9500000476837158,
+              0.8204946517944336,
+              0.6643186807632446,
+              -0.949999988079071,
+              0.8273274302482605,
+              0.6658393740653992,
+              -0.949999988079071,
+              0.8341602683067322,
+              0.6673600077629089,
+              -0.949999988079071,
+              0.8409931063652039,
+              0.6688806414604187
+            ],
+            "path_segments_json": "[{\"kind\": \"arc\", \"center\": [-0.949999988079071, 0.8323369026184082, 0.7400000095367432], \"radius\": 0.07130141450516911, \"start\": -1.3518168040374723, \"sweep\": 2.7036336080749446, \"length\": 0.19277290055945753}, {\"kind\": \"line\", \"start\": [-0.949999988079071, 0.8478259444236755, 0.8095987439155579], \"end\": [-0.949999988079071, 0.3787226676940918, 0.9139968156814575], \"length\": 0.48057969874738804}, {\"kind\": \"arc\", \"center\": [-0.949999988079071, 0.3400000035762787, 0.7400000095367432], \"radius\": 0.1782535362629228, \"start\": 1.3518168040374723, \"sweep\": 3.5795516991046417, \"length\": 0.6380677486013562}, {\"kind\": \"line\", \"start\": [-0.949999988079071, 0.3787226676940918, 0.5660032033920288], \"end\": [-0.949999988079071, 0.8478259444236755, 0.6704012751579285], \"length\": 0.48057969874738804}]",
+            "path_length_m": 1.7920000466555899,
+            "link_pitch_m": 0.028,
+            "link_count": 64,
+            "link_rest_centers_web": [
+              -0.949999988079071,
+              0.8611063957214355,
+              0.6747604012489319,
+              -0.949999988079071,
+              0.8838825821876526,
+              0.6907360553741455,
+              -0.949999988079071,
+              0.898811399936676,
+              0.7142117023468018,
+              -0.949999988079071,
+              0.9036200642585754,
+              0.7416134476661682,
+              -0.949999988079071,
+              0.8975765109062195,
+              0.7687695026397705,
+              -0.949999988079071,
+              0.8816008567810059,
+              0.7915456891059875,
+              -0.949999988079071,
+              0.8581252098083496,
+              0.806474506855011,
+              -0.949999988079071,
+              0.8310102224349976,
+              0.8133410215377808,
+              -0.949999988079071,
+              0.8036788702011108,
+              0.8194236159324646,
+              -0.949999988079071,
+              0.7763475179672241,
+              0.8255061507225037,
+              -0.949999988079071,
+              0.7490161657333374,
+              0.831588625907898,
+              -0.9499999284744263,
+              0.7216848731040955,
+              0.8376712203025818,
+              -0.949999988079071,
+              0.694353461265564,
+              0.8437537550926208,
+              -0.9499999284744263,
+              0.6670221090316772,
+              0.8498362898826599,
+              -0.949999988079071,
+              0.6396907567977905,
+              0.855918824672699,
+              -0.949999988079071,
+              0.6123594045639038,
+              0.8620014190673828,
+              -0.949999988079071,
+              0.5850281119346619,
+              0.8680839538574219,
+              -0.9499999284744263,
+              0.5576967000961304,
+              0.8741664886474609,
+              -0.949999988079071,
+              0.5303653478622437,
+              0.8802490234375,
+              -0.9499999284744263,
+              0.5030340552330017,
+              0.8863315582275391,
+              -0.949999988079071,
+              0.4757026731967926,
+              0.8924140930175781,
+              -0.949999988079071,
+              0.44837135076522827,
+              0.8984966278076172,
+              -0.949999988079071,
+              0.42103999853134155,
+              0.9045791625976562,
+              -0.949999988079071,
+              0.39370864629745483,
+              0.9106617569923401,
+              -0.949999988079071,
+              0.36629021167755127,
+              0.9163041114807129,
+              -0.949999988079071,
+              0.33838650584220886,
+              0.9182462692260742,
+              -0.949999988079071,
+              0.31052249670028687,
+              0.9157993197441101,
+              -0.949999988079071,
+              0.2833843529224396,
+              0.909023642539978,
+              -0.949999988079071,
+              0.2576402723789215,
+              0.8980860710144043,
+              -0.949999988079071,
+              0.23392415046691895,
+              0.8832558393478394,
+              -0.949999988079071,
+              0.21281996369361877,
+              0.8648982048034668,
+              -0.949999988079071,
+              0.19484737515449524,
+              0.8434651494026184,
+              -0.949999988079071,
+              0.18044893443584442,
+              0.8194844722747803,
+              -0.949999988079071,
+              0.16997916996479034,
+              0.7935465574264526,
+              -0.949999988079071,
+              0.16369587182998657,
+              0.7662902474403381,
+              -0.949999988079071,
+              0.16175377368927002,
+              0.7383865118026733,
+              -0.949999988079071,
+              0.16420069336891174,
+              0.7105225324630737,
+              -0.949999988079071,
+              0.17097635567188263,
+              0.683384358882904,
+              -0.949999988079071,
+              0.18191397190093994,
+              0.657640278339386,
+              -0.949999988079071,
+              0.1967441737651825,
+              0.633924126625061,
+              -0.949999988079071,
+              0.21510180830955505,
+              0.6128199696540833,
+              -0.949999988079071,
+              0.23653486371040344,
+              0.5948473811149597,
+              -0.949999988079071,
+              0.26051557064056396,
+              0.5804489254951477,
+              -0.949999988079071,
+              0.2864534258842468,
+              0.569979190826416,
+              -0.949999988079071,
+              0.3137097954750061,
+              0.5636959075927734,
+              -0.949999988079071,
+              0.3416135013103485,
+              0.5617537498474121,
+              -0.949999988079071,
+              0.3694775104522705,
+              0.5642006993293762,
+              -0.949999988079071,
+              0.39685866236686707,
+              0.5700393319129944,
+              -0.949999988079071,
+              0.4241899847984314,
+              0.5761218667030334,
+              -0.949999988079071,
+              0.4515213370323181,
+              0.5822044610977173,
+              -0.949999988079071,
+              0.47885268926620483,
+              0.5882869958877563,
+              -0.9499999284744263,
+              0.5061840415000916,
+              0.5943695306777954,
+              -0.949999988079071,
+              0.5335153341293335,
+              0.6004520654678345,
+              -0.9499999284744263,
+              0.560846745967865,
+              0.6065346002578735,
+              -0.949999988079071,
+              0.5881780982017517,
+              0.6126171350479126,
+              -0.949999988079071,
+              0.6155094504356384,
+              0.6186996698379517,
+              -0.949999988079071,
+              0.6428407430648804,
+              0.6247822046279907,
+              -0.9500000476837158,
+              0.6701721549034119,
+              0.6308647394180298,
+              -0.949999988079071,
+              0.6975034475326538,
+              0.6369472742080688,
+              -0.9499999284744263,
+              0.7248347997665405,
+              0.6430298089981079,
+              -0.949999988079071,
+              0.752166211605072,
+              0.649112343788147,
+              -0.9499999284744263,
+              0.779497504234314,
+              0.6551949381828308,
+              -0.949999988079071,
+              0.8068288564682007,
+              0.6612774729728699,
+              -0.949999988079071,
+              0.8341602683067322,
+              0.6673599481582642
+            ],
+            "link_rest_tangents_web": [
+              0.0,
+              0.9149835705757141,
+              0.4034910500049591,
+              0.0,
+              0.6909253001213074,
+              0.7229261994361877,
+              0.0,
+              0.3616798520088196,
+              0.9323023557662964,
+              0.0,
+              -0.022628050297498703,
+              0.9997439384460449,
+              0.0,
+              -0.4034910500049591,
+              0.9149835705757141,
+              0.0,
+              -0.7229261994361877,
+              0.6909253001213074,
+              0.0,
+              -0.9323023557662964,
+              0.3616798520088196,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              -0.9890638589859009,
+              0.14748775959014893,
+              0.0,
+              -0.9999590516090393,
+              -0.009051738306879997,
+              0.0,
+              -0.9862318634986877,
+              -0.16536834836006165,
+              0.0,
+              -0.948220431804657,
+              -0.31761303544044495,
+              0.0,
+              -0.8868606090545654,
+              -0.462037056684494,
+              0.0,
+              -0.8036633729934692,
+              -0.5950841903686523,
+              0.0,
+              -0.7006772756576538,
+              -0.7134783864021301,
+              0.0,
+              -0.5804381370544434,
+              -0.8143043518066406,
+              0.0,
+              -0.44590672850608826,
+              -0.8950794339179993,
+              0.0,
+              -0.3003956079483032,
+              -0.953814685344696,
+              0.0,
+              -0.14748775959014893,
+              -0.9890638589859009,
+              0.0,
+              0.009051738306879997,
+              -0.9999590516090393,
+              0.0,
+              0.16536834836006165,
+              -0.9862318634986877,
+              0.0,
+              0.31761303544044495,
+              -0.948220431804657,
+              0.0,
+              0.462037056684494,
+              -0.8868606090545654,
+              0.0,
+              0.5950841903686523,
+              -0.8036633729934692,
+              0.0,
+              0.7134783864021301,
+              -0.7006772756576538,
+              0.0,
+              0.8143043518066406,
+              -0.5804381370544434,
+              0.0,
+              0.8950794339179993,
+              -0.44590672850608826,
+              0.0,
+              0.953814685344696,
+              -0.3003956079483032,
+              0.0,
+              0.9890638589859009,
+              -0.14748775959014893,
+              0.0,
+              0.9999590516090393,
+              0.009051738306879997,
+              0.0,
+              0.9862318634986877,
+              0.16536834836006165,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167,
+              0.0,
+              0.9761196374893188,
+              0.21723362803459167
+            ],
+            "animation": "One merged mesh; assign exported vertices to nearest rest link centre, retain offsets in X/tangent/normal frame, resample path at (i+0.5)*pitch + travel. Recompute normals in moving basis. Do not rotate entire loop.",
+            "mapping_max_rest_radius_m": 0.021,
+            "forward_path_sign": -1,
+            "tooth_pitch_definition": "Uniform arc pitch 0.028m; stylized nonphysical chain, no rigid-joint physics claimed"
+          },
+          "mesh": 3
+        },
+        {
+          "index": 4,
+          "name": "Saw_DriveSprocket",
+          "path": "/Saw/Saw_DriveSprocket",
+          "local_translation": [
+            -0.949999988079071,
+            0.8323369026184082,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.949999988079071,
+            0.8323369026184082,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.07130141450516911,
+            "pitch_radius_m": 0.07130141450516911,
+            "tooth_count": 16,
+            "forward_rotation_sign": -1,
+            "tooth_geometry_phase_rad": -1.3027294188251317,
+            "tooth_tip_radius_m": 0.0683014145051691,
+            "tooth_root_radius_m": 0.05930141450516911,
+            "chain_pin_radial_clearance_m": 0.001
+          },
+          "mesh": 4
+        },
+        {
+          "index": 5,
+          "name": "Saw_GuideBar",
+          "path": "/Saw/Saw_GuideBar",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "removed_zero_area_faces": 32
+          },
+          "mesh": 5
+        },
+        {
+          "index": 6,
+          "name": "Saw_Housing_1_023 Orange enamel",
+          "path": "/Saw/Saw_Housing_1_023 Orange enamel",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 6
+        },
+        {
+          "index": 7,
+          "name": "Saw_Housing_1_023 Rubber and chain roots",
+          "path": "/Saw/Saw_Housing_1_023 Rubber and chain roots",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 7
+        },
+        {
+          "index": 9,
+          "name": "Saw_Starter",
+          "path": "/Saw/Saw_Starter",
+          "local_translation": [
+            -1.059999942779541,
+            0.8289999961853027,
+            0.7269999980926514
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -1.059999942779541,
+            0.8289999961853027,
+            0.7269999980926514
+          ],
+          "extras": {},
+          "mesh": null
+        },
+        {
+          "index": 8,
+          "name": "Saw_StarterGrip",
+          "path": "/Saw/Saw_Starter/Saw_StarterGrip",
+          "local_translation": [
+            1.059999942779541,
+            -0.8289999961853027,
+            -0.7269999980926514
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 8
+        },
+        {
+          "index": 10,
+          "name": "Saw_Trigger",
+          "path": "/Saw/Saw_Trigger",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 9
+        },
+        {
+          "index": 22,
+          "name": "Saw_WheelRing",
+          "path": "/Saw/Saw_WheelRing",
+          "local_translation": [
+            -0.949999988079071,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.949999988079071,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.1782535362629228,
+            "pitch_radius_m": 0.1782535362629228,
+            "tooth_count": 40,
+            "forward_rotation_sign": -1,
+            "rotation_reference": "Four contrast bolt seats, dark hub and one red index; all children rotate with ring",
+            "shared_phase_node": "Wheel_RL",
+            "shared_physical_axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "tooth_geometry_phase_rad": 1.3638636937552002,
+            "tooth_tip_radius_m": 0.1752535362629228,
+            "tooth_root_radius_m": 0.1662535362629228,
+            "chain_pin_radial_clearance_m": 0.001
+          },
+          "mesh": 21
+        },
+        {
+          "index": 11,
+          "name": "Saw_HubSeat",
+          "path": "/Saw/Saw_WheelRing/Saw_HubSeat",
+          "local_translation": [
+            0.017499983310699463,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9325000047683716,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.035,
+            "rest_center_web": [
+              -0.9325,
+              0.34,
+              0.74
+            ],
+            "role": "Direct rotating seat on existing outer wheel hub, no separate shaft"
+          },
+          "mesh": 10
+        },
+        {
+          "index": 12,
+          "name": "Saw_RingBoltHead",
+          "path": "/Saw/Saw_WheelRing/Saw_RingBoltHead",
+          "local_translation": [
+            -0.016000032424926758,
+            0.1119999885559082,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9660000205039978,
+            0.4519999921321869,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.013,
+            "rest_center_web": [
+              -0.966,
+              0.452,
+              0.74
+            ]
+          },
+          "mesh": 11
+        },
+        {
+          "index": 13,
+          "name": "Saw_RingBoltHead.001",
+          "path": "/Saw/Saw_WheelRing/Saw_RingBoltHead.001",
+          "local_translation": [
+            -0.016000032424926758,
+            0,
+            0.1119999885559082
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9660000205039978,
+            0.3400000035762787,
+            0.8519999980926514
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.013,
+            "rest_center_web": [
+              -0.966,
+              0.34,
+              0.852
+            ]
+          },
+          "mesh": 12
+        },
+        {
+          "index": 14,
+          "name": "Saw_RingBoltHead.002",
+          "path": "/Saw/Saw_WheelRing/Saw_RingBoltHead.002",
+          "local_translation": [
+            -0.016000032424926758,
+            -0.1120000034570694,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9660000205039978,
+            0.2280000001192093,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.013,
+            "rest_center_web": [
+              -0.966,
+              0.22800000000000004,
+              0.74
+            ]
+          },
+          "mesh": 13
+        },
+        {
+          "index": 15,
+          "name": "Saw_RingBoltHead.003",
+          "path": "/Saw/Saw_WheelRing/Saw_RingBoltHead.003",
+          "local_translation": [
+            -0.016000032424926758,
+            0,
+            -0.1119999885559082
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9660000205039978,
+            0.3400000035762787,
+            0.628000020980835
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.013,
+            "rest_center_web": [
+              -0.966,
+              0.34,
+              0.628
+            ]
+          },
+          "mesh": 14
+        },
+        {
+          "index": 16,
+          "name": "Saw_RingBoltWasher",
+          "path": "/Saw/Saw_WheelRing/Saw_RingBoltWasher",
+          "local_translation": [
+            -0.009999990463256836,
+            0.1119999885559082,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9599999785423279,
+            0.4519999921321869,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.023,
+            "rest_center_web": [
+              -0.96,
+              0.452,
+              0.74
+            ]
+          },
+          "mesh": 15
+        },
+        {
+          "index": 17,
+          "name": "Saw_RingBoltWasher.001",
+          "path": "/Saw/Saw_WheelRing/Saw_RingBoltWasher.001",
+          "local_translation": [
+            -0.009999990463256836,
+            0,
+            0.1119999885559082
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9599999785423279,
+            0.3400000035762787,
+            0.8519999980926514
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.023,
+            "rest_center_web": [
+              -0.96,
+              0.34,
+              0.852
+            ]
+          },
+          "mesh": 16
+        },
+        {
+          "index": 18,
+          "name": "Saw_RingBoltWasher.002",
+          "path": "/Saw/Saw_WheelRing/Saw_RingBoltWasher.002",
+          "local_translation": [
+            -0.009999990463256836,
+            -0.1120000034570694,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9599999785423279,
+            0.2280000001192093,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.023,
+            "rest_center_web": [
+              -0.96,
+              0.22800000000000004,
+              0.74
+            ]
+          },
+          "mesh": 17
+        },
+        {
+          "index": 19,
+          "name": "Saw_RingBoltWasher.003",
+          "path": "/Saw/Saw_WheelRing/Saw_RingBoltWasher.003",
+          "local_translation": [
+            -0.009999990463256836,
+            0,
+            -0.1119999885559082
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9599999785423279,
+            0.3400000035762787,
+            0.628000020980835
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.023,
+            "rest_center_web": [
+              -0.96,
+              0.34,
+              0.628
+            ]
+          },
+          "mesh": 18
+        },
+        {
+          "index": 20,
+          "name": "Saw_RingContrastHub",
+          "path": "/Saw/Saw_WheelRing/Saw_RingContrastHub",
+          "local_translation": [
+            -0.01100003719329834,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.9610000252723694,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.052,
+            "rest_center_web": [
+              -0.961,
+              0.34,
+              0.74
+            ]
+          },
+          "mesh": 19
+        },
+        {
+          "index": 21,
+          "name": "Saw_RingRotationIndex",
+          "path": "/Saw/Saw_WheelRing/Saw_RingRotationIndex",
+          "local_translation": [
+            0.949999988079071,
+            -0.3400000035762787,
+            -0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {},
+          "mesh": 20
+        }
+      ]
+    },
+    "hamster": {
+      "file": "hamster.glb",
+      "sha256": "4fa8f0154e0a2bf35f43d5db83d7f6132b01aebeae3b03fcbad3aedc72a6ffb9",
+      "bytes": 298756,
+      "triangles": 5416,
+      "materials": 9,
+      "textures": 0,
+      "nodes": [
+        {
+          "index": 25,
+          "name": "Hamster",
+          "path": "/Hamster",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "id": "024",
+            "version": "v003",
+            "drum_center_web": [
+              -0.20999999344348907,
+              0.7699999809265137,
+              0.9800000190734863
+            ],
+            "running_radius_m": 0.225,
+            "paw_contract": "[{\"node\": \"Hamster_Foot_FL\", \"leg_node\": \"Hamster_Leg_FL\", \"shin_node\": \"Hamster_Shin_FL\", \"upper_length_m\": 0.029372039129153326, \"lower_length_m\": 0.054430813691000474, \"knee_web\": [-0.18850000202655792, 0.5894205570220947, 0.9549999833106995], \"hip_web\": [-0.17599999904632568, 0.6159999966621399, 0.9549999833106995], \"foot_center_web\": [-0.14100000262260437, 0.5628411769866943, 0.9549999833106995], \"contact_web\": [-0.14100000262260437, 0.5558411478996277, 0.9549999833106995], \"neutral_contact_angle_rad\": 0.31168894281661796, \"cycle_offset\": 0.0, \"stance_fraction\": 0.68, \"swing_lift_m\": 0.03, \"stance_sweep_rad\": 0.2}, {\"node\": \"Hamster_Foot_FR\", \"leg_node\": \"Hamster_Leg_FR\", \"shin_node\": \"Hamster_Shin_FR\", \"upper_length_m\": 0.029372039129153326, \"lower_length_m\": 0.054430813691000474, \"knee_web\": [-0.18850000202655792, 0.5894205570220947, 1.0049999952316284], \"hip_web\": [-0.17599999904632568, 0.6159999966621399, 1.0049999952316284], \"foot_center_web\": [-0.14100000262260437, 0.5628411769866943, 1.0049999952316284], \"contact_web\": [-0.14100000262260437, 0.5558411478996277, 1.0049999952316284], \"neutral_contact_angle_rad\": 0.31168894281661796, \"cycle_offset\": 0.25, \"stance_fraction\": 0.68, \"swing_lift_m\": 0.03, \"stance_sweep_rad\": 0.2}, {\"node\": \"Hamster_Foot_RL\", \"leg_node\": \"Hamster_Leg_RL\", \"shin_node\": \"Hamster_Shin_RL\", \"upper_length_m\": 0.03981499955300813, \"lower_length_m\": 0.04056151655616578, \"knee_web\": [-0.2475000023841858, 0.5892608165740967, 0.9549999833106995], \"hip_web\": [-0.2770000100135803, 0.6159999966621399, 0.9549999833106995], \"foot_center_web\": [-0.27799999713897705, 0.5625215768814087, 0.9549999833106995], \"contact_web\": [-0.27799999713897705, 0.555521547794342, 0.9549999833106995], \"neutral_contact_angle_rad\": -0.30702306248516087, \"cycle_offset\": 0.5, \"stance_fraction\": 0.68, \"swing_lift_m\": 0.03, \"stance_sweep_rad\": 0.2}, {\"node\": \"Hamster_Foot_RR\", \"leg_node\": \"Hamster_Leg_RR\", \"shin_node\": \"Hamster_Shin_RR\", \"upper_length_m\": 0.03981499955300813, \"lower_length_m\": 0.04056151655616578, \"knee_web\": [-0.2475000023841858, 0.5892608165740967, 1.0049999952316284], \"hip_web\": [-0.2770000100135803, 0.6159999966621399, 1.0049999952316284], \"foot_center_web\": [-0.27799999713897705, 0.5625215768814087, 1.0049999952316284], \"contact_web\": [-0.27799999713897705, 0.555521547794342, 1.0049999952316284], \"neutral_contact_angle_rad\": -0.30702306248516087, \"cycle_offset\": 0.75, \"stance_fraction\": 0.68, \"swing_lift_m\": 0.03, \"stance_sweep_rad\": 0.2}]",
+            "bevel_apex_web": [
+              -0.21,
+              0.77,
+              0.74
+            ],
+            "drum_angular_speed_over_axle": 1.6666666666666667,
+            "gait_contract": "Let alpha be wheel angle about +X (<0 forward), drum theta=(5/3)*alpha about +Z. Each stance foot contact beta=betaNeutral+0.1-0.2*(u/.68), u=fract(-theta/(.20/.68)+offset). Contact=(cx+R*sin(beta),cy-R*cos(beta),z). During swing interpolate beta from betaNeutral-.1 to betaNeutral+.1 and lift inward .03*sin(pi*(u-.68)/.32). Feet rotate about Z by beta-betaNeutral to preserve curved sole contact; leg aims at foot. Reverse alpha reverses the continuous cycle. Body/head/ears secondary, never parent drum.",
+            "gait_cycle_drum_angle_rad": 0.29411764705882354,
+            "limits": "Geometry and contact contract; runtime uses independent named upper-leg and shin nodes for two-segment IK. Swept collision and exported mesh validation remain required."
+          },
+          "mesh": null
+        },
+        {
+          "index": 0,
+          "name": "Hamster_AxleCoupler_L",
+          "path": "/Hamster/Hamster_AxleCoupler_L",
+          "local_translation": [
+            -0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.022,
+            "rest_center_web": [
+              -0.16,
+              0.34,
+              0.74
+            ],
+            "angular_speed_over_axle": 1.0
+          },
+          "mesh": 0
+        },
+        {
+          "index": 1,
+          "name": "Hamster_AxleCoupler_R",
+          "path": "/Hamster/Hamster_AxleCoupler_R",
+          "local_translation": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.1599999964237213,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.022,
+            "rest_center_web": [
+              0.16,
+              0.34,
+              0.74
+            ],
+            "angular_speed_over_axle": 1.0
+          },
+          "mesh": 1
+        },
+        {
+          "index": 2,
+          "name": "Hamster_AxlePulley",
+          "path": "/Hamster/Hamster_AxlePulley",
+          "local_translation": [
+            -0.28999999165534973,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.28999999165534973,
+            0.3400000035762787,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.075,
+            "rest_center_web": [
+              -0.29,
+              0.34,
+              0.74
+            ],
+            "forward_sign": -1.0,
+            "angular_speed_over_axle": 1.0
+          },
+          "mesh": 2
+        },
+        {
+          "index": 3,
+          "name": "Hamster_Belt",
+          "path": "/Hamster/Hamster_Belt",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "closed_path_web": "[[-0.28999999165534973, 0.773279070854187, 0.6931145191192627], [-0.28999999165534973, 0.779102623462677, 0.6938899159431458], [-0.28999999165534973, 0.7847840189933777, 0.695385754108429], [-0.28999999165534973, 0.7902343273162842, 0.6975786685943604], [-0.28999999165534973, 0.7953685522079468, 0.7004344463348389], [-0.28999999165534973, 0.8001063466072083, 0.703908383846283], [-0.28999999165534973, 0.8043738007545471, 0.7079463005065918], [-0.28999999165534973, 0.8081040978431702, 0.7124850153923035], [-0.28999999165534973, 0.8112390637397766, 0.71745365858078], [-0.28999999165534973, 0.8137296438217163, 0.7227745652198792], [-0.28999999165534973, 0.8155369758605957, 0.7283646464347839], [-0.28999999165534973, 0.8166328072547913, 0.7341365218162537], [-0.28999999165534973, 0.8169999718666077, 0.7400000095367432], [-0.28999999165534973, 0.8166328072547913, 0.7458634972572327], [-0.28999999165534973, 0.8155369758605957, 0.7516353726387024], [-0.28999999165534973, 0.8137296438217163, 0.7572254538536072], [-0.28999999165534973, 0.8112390637397766, 0.7625463604927063], [-0.28999999165534973, 0.8081040978431702, 0.7675150036811829], [-0.28999999165534973, 0.8043738007545471, 0.7720537185668945], [-0.28999999165534973, 0.8001063466072083, 0.7760916352272034], [-0.28999999165534973, 0.7953685522079468, 0.7795655727386475], [-0.28999999165534973, 0.7902343273162842, 0.782421350479126], [-0.28999999165534973, 0.7847840189933777, 0.7846142649650574], [-0.28999999165534973, 0.779102623462677, 0.7861101031303406], [-0.28999999165534973, 0.773279070854187, 0.7868854999542236], [-0.28999999165534973, 0.34537211060523987, 0.8168123960494995], [-0.28999999165534973, 0.33485299348831177, 0.8168277740478516], [-0.28999999165534973, 0.3244299292564392, 0.8154093623161316], [-0.28999999165534973, 0.31429746747016907, 0.8125836253166199], [-0.28999999165534973, 0.30464470386505127, 0.8084032535552979], [-0.28999999165534973, 0.29565173387527466, 0.8029462695121765], [-0.28999999165534973, 0.2874864339828491, 0.796314537525177], [-0.28999999165534973, 0.28030121326446533, 0.788631796836853], [-0.28999999165534973, 0.27423012256622314, 0.780041515827179], [-0.28999999165534973, 0.2693864703178406, 0.770703911781311], [-0.28999999165534973, 0.2658606767654419, 0.7607932686805725], [-0.28999999165534973, 0.26371851563453674, 0.7504945397377014], [-0.28999999165534973, 0.2630000114440918, 0.7400000095367432], [-0.28999999165534973, 0.26371851563453674, 0.7295054793357849], [-0.28999999165534973, 0.2658606767654419, 0.7192067503929138], [-0.28999999165534973, 0.2693864703178406, 0.7092961072921753], [-0.28999999165534973, 0.27423012256622314, 0.6999585032463074], [-0.28999999165534973, 0.28030121326446533, 0.6913682222366333], [-0.28999999165534973, 0.2874864339828491, 0.6836854815483093], [-0.28999999165534973, 0.29565173387527466, 0.6770537495613098], [-0.28999999165534973, 0.30464470386505127, 0.6715967655181885], [-0.28999999165534973, 0.31429746747016907, 0.6674163937568665], [-0.28999999165534973, 0.3244299292564392, 0.6645906567573547], [-0.28999999165534973, 0.33485299348831177, 0.6631722450256348], [-0.28999999165534973, 0.34537211060523987, 0.6631876230239868]]",
+            "path_closed": true,
+            "width_m": 0.02,
+            "forward_motion": "Upper/lower pulley negative X; fixed contour, markers circulate at speed .045*abs(drumAngularVelocity)."
+          },
+          "mesh": 3
+        },
+        {
+          "index": 4,
+          "name": "Hamster_BevelInput",
+          "path": "/Hamster/Hamster_BevelInput",
+          "local_translation": [
+            -0.20999999344348907,
+            0.7699999809265137,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.20999999344348907,
+            0.7699999809265137,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "teeth": 12,
+            "pitch_cone_half_angle_deg": 45.0,
+            "pitch_radius_outer_m": 0.037,
+            "geometry_phase_rad": 0.39269908169872414,
+            "forward_sign": -1.0,
+            "ratio": 1.0
+          },
+          "mesh": 4
+        },
+        {
+          "index": 5,
+          "name": "Hamster_BevelOutput",
+          "path": "/Hamster/Hamster_BevelOutput",
+          "local_translation": [
+            -0.20999999344348907,
+            0.7699999809265137,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.20999999344348907,
+            0.7699999809265137,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "teeth": 12,
+            "pitch_cone_half_angle_deg": 45.0,
+            "pitch_radius_outer_m": 0.037,
+            "geometry_phase_rad": 0,
+            "forward_sign": 1.0,
+            "ratio": 1.0
+          },
+          "mesh": 5
+        },
+        {
+          "index": 6,
+          "name": "Hamster_Body",
+          "path": "/Hamster/Hamster_Body",
+          "local_translation": [
+            -0.23499999940395355,
+            0.6190000176429749,
+            0.9800000190734863
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.23499999940395355,
+            0.6190000176429749,
+            0.9800000190734863
+          ],
+          "extras": {
+            "motion": "Independent body; visual bob <=0.008m, pitch <=0.035rad; never inherits drum rotation."
+          },
+          "mesh": 6
+        },
+        {
+          "index": 7,
+          "name": "Hamster_Drum",
+          "path": "/Hamster/Hamster_Drum",
+          "local_translation": [
+            -0.20999999344348907,
+            0.7699999809265137,
+            0.9800000190734863
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.20999999344348907,
+            0.7699999809265137,
+            0.9800000190734863
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "forward_sign": -1.0,
+            "inner_radius_m": 0.225,
+            "outer_radius_m": 0.25,
+            "width_m": 0.18,
+            "max_polygon_gap_m": 0.00027134920583832267
+          },
+          "mesh": 7
+        },
+        {
+          "index": 8,
+          "name": "Hamster_Ear_L",
+          "path": "/Hamster/Hamster_Ear_L",
+          "local_translation": [
+            -0.164000004529953,
+            0.6809999942779541,
+            0.9539999961853027
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.164000004529953,
+            0.6809999942779541,
+            0.9539999961853027
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "motion": "Secondary ear motion <=0.06rad."
+          },
+          "mesh": 8
+        },
+        {
+          "index": 9,
+          "name": "Hamster_Ear_R",
+          "path": "/Hamster/Hamster_Ear_R",
+          "local_translation": [
+            -0.164000004529953,
+            0.6809999942779541,
+            1.00600004196167
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.164000004529953,
+            0.6809999942779541,
+            1.00600004196167
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "motion": "Secondary ear motion <=0.06rad."
+          },
+          "mesh": 9
+        },
+        {
+          "index": 10,
+          "name": "Hamster_Foot_FL",
+          "path": "/Hamster/Hamster_Foot_FL",
+          "local_translation": [
+            -0.14100000262260437,
+            0.5628411769866943,
+            0.9549999833106995
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.14100000262260437,
+            0.5628411769866943,
+            0.9549999833106995
+          ],
+          "extras": {
+            "upper_length_m": 0.029372039129153326,
+            "lower_length_m": 0.054430813691000474,
+            "knee_web": [
+              -0.18850000202655792,
+              0.5894205570220947,
+              0.9549999833106995
+            ],
+            "hip_web": [
+              -0.17599999904632568,
+              0.6159999966621399,
+              0.9549999833106995
+            ],
+            "foot_center_web": [
+              -0.14100000262260437,
+              0.5628411769866943,
+              0.9549999833106995
+            ],
+            "contact_web": [
+              -0.14100000262260437,
+              0.5558411478996277,
+              0.9549999833106995
+            ],
+            "neutral_contact_angle_rad": 0.31168894281661796,
+            "cycle_offset": 0.0,
+            "stance_fraction": 0.68,
+            "swing_lift_m": 0.03,
+            "stance_sweep_rad": 0.2
+          },
+          "mesh": 10
+        },
+        {
+          "index": 11,
+          "name": "Hamster_Foot_FR",
+          "path": "/Hamster/Hamster_Foot_FR",
+          "local_translation": [
+            -0.14100000262260437,
+            0.5628411769866943,
+            1.0049999952316284
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.14100000262260437,
+            0.5628411769866943,
+            1.0049999952316284
+          ],
+          "extras": {
+            "upper_length_m": 0.029372039129153326,
+            "lower_length_m": 0.054430813691000474,
+            "knee_web": [
+              -0.18850000202655792,
+              0.5894205570220947,
+              1.0049999952316284
+            ],
+            "hip_web": [
+              -0.17599999904632568,
+              0.6159999966621399,
+              1.0049999952316284
+            ],
+            "foot_center_web": [
+              -0.14100000262260437,
+              0.5628411769866943,
+              1.0049999952316284
+            ],
+            "contact_web": [
+              -0.14100000262260437,
+              0.5558411478996277,
+              1.0049999952316284
+            ],
+            "neutral_contact_angle_rad": 0.31168894281661796,
+            "cycle_offset": 0.25,
+            "stance_fraction": 0.68,
+            "swing_lift_m": 0.03,
+            "stance_sweep_rad": 0.2
+          },
+          "mesh": 11
+        },
+        {
+          "index": 12,
+          "name": "Hamster_Foot_RL",
+          "path": "/Hamster/Hamster_Foot_RL",
+          "local_translation": [
+            -0.27799999713897705,
+            0.5625215768814087,
+            0.9549999833106995
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.27799999713897705,
+            0.5625215768814087,
+            0.9549999833106995
+          ],
+          "extras": {
+            "upper_length_m": 0.03981499955300813,
+            "lower_length_m": 0.04056151655616578,
+            "knee_web": [
+              -0.2475000023841858,
+              0.5892608165740967,
+              0.9549999833106995
+            ],
+            "hip_web": [
+              -0.2770000100135803,
+              0.6159999966621399,
+              0.9549999833106995
+            ],
+            "foot_center_web": [
+              -0.27799999713897705,
+              0.5625215768814087,
+              0.9549999833106995
+            ],
+            "contact_web": [
+              -0.27799999713897705,
+              0.555521547794342,
+              0.9549999833106995
+            ],
+            "neutral_contact_angle_rad": -0.30702306248516087,
+            "cycle_offset": 0.5,
+            "stance_fraction": 0.68,
+            "swing_lift_m": 0.03,
+            "stance_sweep_rad": 0.2
+          },
+          "mesh": 12
+        },
+        {
+          "index": 13,
+          "name": "Hamster_Foot_RR",
+          "path": "/Hamster/Hamster_Foot_RR",
+          "local_translation": [
+            -0.27799999713897705,
+            0.5625215768814087,
+            1.0049999952316284
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.27799999713897705,
+            0.5625215768814087,
+            1.0049999952316284
+          ],
+          "extras": {
+            "upper_length_m": 0.03981499955300813,
+            "lower_length_m": 0.04056151655616578,
+            "knee_web": [
+              -0.2475000023841858,
+              0.5892608165740967,
+              1.0049999952316284
+            ],
+            "hip_web": [
+              -0.2770000100135803,
+              0.6159999966621399,
+              1.0049999952316284
+            ],
+            "foot_center_web": [
+              -0.27799999713897705,
+              0.5625215768814087,
+              1.0049999952316284
+            ],
+            "contact_web": [
+              -0.27799999713897705,
+              0.555521547794342,
+              1.0049999952316284
+            ],
+            "neutral_contact_angle_rad": -0.30702306248516087,
+            "cycle_offset": 0.75,
+            "stance_fraction": 0.68,
+            "swing_lift_m": 0.03,
+            "stance_sweep_rad": 0.2
+          },
+          "mesh": 13
+        },
+        {
+          "index": 14,
+          "name": "Hamster_Head",
+          "path": "/Hamster/Hamster_Head",
+          "local_translation": [
+            -0.17399999499320984,
+            0.6449999809265137,
+            0.9800000190734863
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.17399999499320984,
+            0.6449999809265137,
+            0.9800000190734863
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "motion": "Nod <=0.045rad with slight phase lag to body."
+          },
+          "mesh": 14
+        },
+        {
+          "index": 15,
+          "name": "Hamster_Leg_FL",
+          "path": "/Hamster/Hamster_Leg_FL",
+          "local_translation": [
+            -0.17599999904632568,
+            0.6159999966621399,
+            0.9549999833106995
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.17599999904632568,
+            0.6159999966621399,
+            0.9549999833106995
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "foot_node": "Hamster_Foot_FL",
+            "rest_endpoint_web": [
+              -0.18850000202655792,
+              0.5894205570220947,
+              0.9549999833106995
+            ],
+            "bend_direction_web": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "motion": "Two-segment IK in XY at fixed Z; retain fore knee toward -X and hind knee toward +X. Body bob <=0.008m."
+          },
+          "mesh": 15
+        },
+        {
+          "index": 16,
+          "name": "Hamster_Leg_FR",
+          "path": "/Hamster/Hamster_Leg_FR",
+          "local_translation": [
+            -0.17599999904632568,
+            0.6159999966621399,
+            1.0049999952316284
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.17599999904632568,
+            0.6159999966621399,
+            1.0049999952316284
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "foot_node": "Hamster_Foot_FR",
+            "rest_endpoint_web": [
+              -0.18850000202655792,
+              0.5894205570220947,
+              1.0049999952316284
+            ],
+            "bend_direction_web": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "motion": "Two-segment IK in XY at fixed Z; retain fore knee toward -X and hind knee toward +X. Body bob <=0.008m."
+          },
+          "mesh": 16
+        },
+        {
+          "index": 17,
+          "name": "Hamster_Leg_RL",
+          "path": "/Hamster/Hamster_Leg_RL",
+          "local_translation": [
+            -0.2770000100135803,
+            0.6159999966621399,
+            0.9549999833106995
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.2770000100135803,
+            0.6159999966621399,
+            0.9549999833106995
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "foot_node": "Hamster_Foot_RL",
+            "rest_endpoint_web": [
+              -0.2475000023841858,
+              0.5892608165740967,
+              0.9549999833106995
+            ],
+            "bend_direction_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "motion": "Two-segment IK in XY at fixed Z; retain fore knee toward -X and hind knee toward +X. Body bob <=0.008m."
+          },
+          "mesh": 17
+        },
+        {
+          "index": 18,
+          "name": "Hamster_Leg_RR",
+          "path": "/Hamster/Hamster_Leg_RR",
+          "local_translation": [
+            -0.2770000100135803,
+            0.6159999966621399,
+            1.0049999952316284
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.2770000100135803,
+            0.6159999966621399,
+            1.0049999952316284
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "foot_node": "Hamster_Foot_RR",
+            "rest_endpoint_web": [
+              -0.2475000023841858,
+              0.5892608165740967,
+              1.0049999952316284
+            ],
+            "bend_direction_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "motion": "Two-segment IK in XY at fixed Z; retain fore knee toward -X and hind knee toward +X. Body bob <=0.008m."
+          },
+          "mesh": 18
+        },
+        {
+          "index": 19,
+          "name": "Hamster_OutputPulley",
+          "path": "/Hamster/Hamster_OutputPulley",
+          "local_translation": [
+            -0.28999999165534973,
+            0.7699999809265137,
+            0.7400000095367432
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.28999999165534973,
+            0.7699999809265137,
+            0.7400000095367432
+          ],
+          "extras": {
+            "axis_web": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "radius_m": 0.045,
+            "rest_center_web": [
+              -0.29,
+              0.77,
+              0.74
+            ],
+            "forward_sign": -1.0,
+            "angular_speed_over_axle": 1.6666666666666667
+          },
+          "mesh": 19
+        },
+        {
+          "index": 20,
+          "name": "Hamster_Shin_FL",
+          "path": "/Hamster/Hamster_Shin_FL",
+          "local_translation": [
+            -0.18850000202655792,
+            0.5894205570220947,
+            0.9549999833106995
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.18850000202655792,
+            0.5894205570220947,
+            0.9549999833106995
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "foot_node": "Hamster_Foot_FL",
+            "rest_endpoint_web": [
+              -0.14100000262260437,
+              0.5628411769866943,
+              0.9549999833106995
+            ]
+          },
+          "mesh": 20
+        },
+        {
+          "index": 21,
+          "name": "Hamster_Shin_FR",
+          "path": "/Hamster/Hamster_Shin_FR",
+          "local_translation": [
+            -0.18850000202655792,
+            0.5894205570220947,
+            1.0049999952316284
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.18850000202655792,
+            0.5894205570220947,
+            1.0049999952316284
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "foot_node": "Hamster_Foot_FR",
+            "rest_endpoint_web": [
+              -0.14100000262260437,
+              0.5628411769866943,
+              1.0049999952316284
+            ]
+          },
+          "mesh": 21
+        },
+        {
+          "index": 22,
+          "name": "Hamster_Shin_RL",
+          "path": "/Hamster/Hamster_Shin_RL",
+          "local_translation": [
+            -0.2475000023841858,
+            0.5892608165740967,
+            0.9549999833106995
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.2475000023841858,
+            0.5892608165740967,
+            0.9549999833106995
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "foot_node": "Hamster_Foot_RL",
+            "rest_endpoint_web": [
+              -0.27799999713897705,
+              0.5625215768814087,
+              0.9549999833106995
+            ]
+          },
+          "mesh": 22
+        },
+        {
+          "index": 23,
+          "name": "Hamster_Shin_RR",
+          "path": "/Hamster/Hamster_Shin_RR",
+          "local_translation": [
+            -0.2475000023841858,
+            0.5892608165740967,
+            1.0049999952316284
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            -0.2475000023841858,
+            0.5892608165740967,
+            1.0049999952316284
+          ],
+          "extras": {
+            "axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "foot_node": "Hamster_Foot_RR",
+            "rest_endpoint_web": [
+              -0.27799999713897705,
+              0.5625215768814087,
+              1.0049999952316284
+            ]
+          },
+          "mesh": 23
+        },
+        {
+          "index": 24,
+          "name": "Hamster_Stand",
+          "path": "/Hamster/Hamster_Stand",
+          "local_translation": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "local_scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot_world": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "extras": {
+            "contact_corners_web": "[[-0.43, 0.6855977267780329, 0.725], [-0.408, 0.683556668911265, 0.725], [-0.408, 0.6867783470894033, 0.74], [-0.43, 0.6847373004483793, 0.74]]",
+            "contact_source": "Actual layout04/base.glb indexed triangle vertical rays; unchanged rim outside service opening",
+            "fixed_pad_seat_depth_m": 0.001,
+            "timber_max_z_m": 0.868,
+            "hub_contact_axis_web": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "hub_contact_center_web": [
+              -0.21,
+              0.77,
+              0.893
+            ],
+            "hub_contact_radius_m": 0.009
+          },
+          "mesh": 24
+        }
+      ]
+    }
+  },
+  "base_revision": "Approved rear L opening; split axle x\u00b1.16\u00b1.018, kettle crankshaft / other drive couplers",
+  "review_scope": "Local exported geometry and inspection animation. Actual game animation/integration by receiving team. No gameplay physics or Android measurements."
+}
