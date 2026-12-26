@@ -1,0 +1,96 @@
+:root {
+  --drive-paper: #f7e6c5;
+  --drive-ink: #3c241b;
+  --drive-red: #b64031;
+  --drive-brass: #c79b60;
+  --drive-head-space: 78px;
+  --drive-foot-space: 130px;
+}
+html,body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+body { background: #533325 url('./ui-assets/workbench.png') center / cover no-repeat; }
+#app { position: relative; width: 100%; height: 100%; isolation: isolate; }
+#app:has(.drive-ui) { background: #533325 url('./ui-assets/workbench.png') center / cover no-repeat; }
+#viewport { position: absolute; inset: 0; touch-action: none; }
+#viewport canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+#controls.drive-ui { position: absolute; inset: 0; z-index: 10; pointer-events: none; user-select: none; color: var(--drive-paper); font: 700 17px/1.1 Arial, 'Segoe UI', sans-serif; }
+.drive-ui *, .drive-ui *::after, .drive-ui *::before { box-sizing: border-box; }
+.drive-header { position: absolute; left: max(22px,env(safe-area-inset-left)); right: max(22px,env(safe-area-inset-right)); top: max(12px,env(safe-area-inset-top)); display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.drive-sign { width: clamp(106px,16vw,172px); filter: drop-shadow(0 3px 5px #24140ecc); }
+.drive-sign img { display: block; max-width: 100%; max-height: 72px; object-fit: contain; object-position: left top; }
+.drive-view, .drive-transport { display: flex; gap: 8px; align-items: stretch; }
+.drive-ui button { cursor: pointer; pointer-events:auto; touch-action: manipulation; -webkit-tap-highlight-color: transparent; font: inherit; }
+.drive-ui button:disabled { opacity: .65; cursor: default; }
+.drive-tool { min-width: 108px; min-height: 46px; position: relative; display: inline-flex; gap: 8px; justify-content: center; align-items: center; padding: 9px 14px; color: var(--drive-ink); background: linear-gradient(#fff0d3,#e8c795); border: 1px solid #c99c68; border-radius: 7px; box-shadow: 0 2px 0 #5c3426, inset 0 0 0 2px #fff4dd3b; font-size: clamp(14px,2.3vh,18px) !important; white-space: nowrap; }
+.drive-tool svg { width: 20px; height: 20px; flex: 0 0 20px; }
+.drive-tool[aria-pressed=true], .drive-pause.is-paused { color: #fff1d8; border-color: #f0ae80; background: linear-gradient(#c64938,#9c3029); box-shadow: 0 2px 0 #53251c, inset 0 0 0 2px #fff1cb2b; }
+.drive-dock { position: absolute; left: max(16px,env(safe-area-inset-left)); right: max(16px,env(safe-area-inset-right)); bottom: max(12px,env(safe-area-inset-bottom)); display: flex; align-items: center; justify-content: space-between; gap: clamp(12px,2vw,26px); padding: 10px 16px 12px; background: #6f3c2c url('./ui-assets/garage-roll.png') center / 100% 100% no-repeat; border: 1px solid #ba885b; border-radius: 10px; box-shadow: 0 4px 15px #2617109c; }
+.drive-options { display: flex; align-items: stretch; gap: 9px; flex: 1 1 auto; min-width: 0; }
+.drive-option { position: relative; flex: 1 1 0; display: grid; grid-template-rows: minmax(0,1fr) auto; align-items: center; justify-items: center; gap: 3px; min-width: 0; max-width: 200px; height: 92px; border: 1px solid #976140; color: #f8e5bd; background: linear-gradient(#4e2e24,#83513b); border-radius: 7px; padding: 5px 5px 7px; box-shadow: inset 0 0 0 2px #e1a37218; text-align: center; font-size: clamp(14px,2.4vh,19px) !important; }
+.drive-option img { width: 100%; max-width: 82px; height: 100%; min-height: 0; display: block; object-fit: contain; transform: scale(1.15); filter: drop-shadow(1px 3px 2px #28160e8c); }
+.drive-option[aria-pressed=true] { color: #fff0ce; border: 2px solid #ffd592; padding: 4px 4px 6px; background: linear-gradient(#a74a31,#703b2b); box-shadow: 0 0 0 1px #d69852a0, inset 0 0 0 2px #ffd68b25; }
+.drive-option[aria-pressed=true]::after { content: ''; position: absolute; top: 7px; right: 8px; width: 9px; height: 9px; border-radius: 50%; background: #ffdc9c; box-shadow: 0 0 0 2px #5b3929; }
+.drive-transport { flex: 0 0 auto; }
+.drive-transport .drive-pause { min-width: 124px; }
+.drive-ui button:active { transform: translateY(1px); filter: brightness(.91); }
+.drive-ui button:focus-visible { outline: 3px solid #ffdda4; outline-offset: 3px; }
+@media (orientation: landscape) and (max-height: 460px) {
+  :root { --drive-head-space: 55px; --drive-foot-space: 88px; }
+  .drive-header { top: max(7px,env(safe-area-inset-top)); left: max(12px,env(safe-area-inset-left)); right: max(12px,env(safe-area-inset-right)); }
+  .drive-sign img { max-height: 43px; }
+  .drive-tool { min-height: 40px; min-width: 90px; padding: 6px 8px; gap: 5px; }
+  .drive-tool svg { width: 17px; height: 17px; flex-basis: 17px; }
+  .drive-dock { left: max(9px,env(safe-area-inset-left)); right: max(9px,env(safe-area-inset-right)); bottom: max(5px,env(safe-area-inset-bottom)); padding: 6px 10px 7px; gap: 10px; }
+  .drive-options { gap: 5px; }
+  .drive-option { height: 66px; padding: 3px 3px 5px; }
+  .drive-option[aria-pressed=true] { padding: 2px 2px 4px; }
+  .drive-option img { max-width: 54px; }
+  .drive-transport { gap: 5px; }
+  .drive-transport .drive-pause { min-width: 90px; }
+}
+@media (orientation: portrait) {
+  :root { --drive-head-space: 92px; --drive-foot-space: 160px; }
+  body, #app:has(.drive-ui) { background-position: 50% 55%; }
+  .drive-header { left: max(10px,env(safe-area-inset-left)); right: max(10px,env(safe-area-inset-right)); }
+  .drive-sign { width: 98px; }
+  .drive-sign img { max-height: 64px; }
+  .drive-tool { min-width: 86px; min-height: 46px; padding: 7px 9px; gap: 5px; }
+  .drive-tool svg { width: 17px; height: 17px; flex-basis: 17px; }
+  .drive-dock { left: max(10px,env(safe-area-inset-left)); right: max(10px,env(safe-area-inset-right)); flex-direction: column; align-items: stretch; gap: 10px; padding: 10px; }
+  .drive-options { gap: 5px; }
+  .drive-option { height: 76px; max-width: none; font-size: 13px !important; }
+  .drive-option img { max-width: 59px; }
+  .drive-transport { justify-content: stretch; }
+  .drive-transport .drive-tool { flex: 1 1 0; }
+}
+@media (prefers-reduced-motion: reduce) { .drive-ui button:active { transform: none; } }
+.body-picker { display:flex; gap:5px; align-items:stretch; margin-left:auto; }
+.body-picker .drive-tool { min-width:78px; }
+@media (orientation: portrait) {
+  .drive-header { flex-wrap:wrap; }
+  .body-picker { order:3; margin-left:0; width:100%; }
+  .body-picker .drive-tool { flex:1; min-height:40px; }
+}
+@media (orientation:landscape) and (max-width:700px) {
+  .drive-sign { width:76px; }
+  .body-picker .drive-tool { min-width:62px; padding:5px; }
+}
+#load-status.preparation-status { inset: 65px 12px auto; text-shadow: 0 1px 4px #301e15; }
+@media (orientation:portrait) { #load-status.preparation-status { inset: 145px 12px auto; } }
+/* Four comparison views, without increasing the bottom dock. */
+.drive-view { gap:5px; }
+.drive-view .drive-tool { min-width:72px; padding:7px 10px; }
+.drive-view .drive-tool[data-view=quarter] { min-width:44px; }
+@media (orientation:landscape) and (max-width:700px) {
+ .drive-header { gap:5px; }
+ .drive-view .drive-tool { min-width:57px; padding:5px 7px; }
+ .drive-view .drive-tool svg { display:none; }
+ .drive-view .drive-tool[data-view=quarter] { min-width:40px; }
+}
+@media (orientation:portrait) {
+ .drive-header { gap:6px; align-items:center; }
+ .drive-view { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); flex:1; }
+ .drive-view .drive-tool { min-width:0; min-height:39px; padding:6px; }
+ .drive-view .drive-tool[data-view=quarter] { min-width:0; }
+ .drive-view .drive-tool svg { display:none; }
+ #load-status.preparation-status { inset:158px 12px auto; }
+}
